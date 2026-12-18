@@ -8,12 +8,21 @@
     groom: '🤵 新郎',
     couple: '💑 雙人',
     group: '👨‍👩‍👧‍👦 親友合照',
-    fun: '🎉 有趣的'
+    fun: '🎉 趣味搞怪'
+  };
+
+  const CAT_ICONS = {
+    bride: '👰',
+    groom: '🤵',
+    couple: '💑',
+    group: '👨‍👩‍👧‍👦',
+    fun: '🎉'
   };
 
   let pinBuffer = '';
   let currentCat = 'all';
   let currentSearch = '';
+  let onlyIllustrated = false;
   let currentOracleCat = 'all';
   let currentFilteredList = [...POSES_DATA];
   let currentModalIndex = 0;
@@ -32,6 +41,7 @@
   const emptySearchState = document.getElementById('emptySearchState');
   const resultCountText = document.getElementById('resultCountText');
   const resetFilterBtn = document.getElementById('resetFilterBtn');
+  const onlyIllustratedBtn = document.getElementById('onlyIllustratedBtn');
   const quickRandomBtn = document.getElementById('quickRandomBtn');
 
   const oracleCatBar = document.getElementById('oracleCatBar');
@@ -49,6 +59,7 @@
 
   const poseModal = document.getElementById('poseModal');
   const modalMeta = document.getElementById('modalMeta');
+  const modalImgWrap = document.getElementById('modalImgWrap');
   const modalImg = document.getElementById('modalImg');
   const modalTitle = document.getElementById('modalTitle');
   const modalTags = document.getElementById('modalTags');
@@ -190,6 +201,7 @@
     const q = currentSearch.trim().toLowerCase();
     return POSES_DATA.filter(p => {
       if (currentCat !== 'all' && p.category !== currentCat) return false;
+      if (onlyIllustrated && !p.img) return false;
       if (!q) return true;
       const hay = `${p.id} ${p.title} ${p.howTo} ${p.cue} ${p.tip} ${p.tags.join(' ')} ${CAT_LABELS[p.category]}`.toLowerCase();
       return hay.includes(q);
@@ -202,9 +214,17 @@
     const isFav = favorites.has(pose.id);
     const numStr = `#${String(pose.id).padStart(2, '0')}`;
 
+    const visualHtml = pose.img
+      ? `<img src="${pose.img}" alt="${pose.title}" loading="lazy" />`
+      : `<div class="pose-placeholder">
+           <div class="pose-placeholder-icon">${CAT_ICONS[pose.category]}</div>
+           <p class="pose-placeholder-desc">${pose.howTo}</p>
+           <span class="pose-placeholder-tag">🎨 統一手繪圖待補</span>
+         </div>`;
+
     card.innerHTML = `
       <div class="pose-thumb">
-        <img src="${pose.img}" alt="${pose.title}" loading="lazy" />
+        ${visualHtml}
         <span class="pose-num-badge">${numStr}</span>
         <button class="card-fav-btn" type="button" aria-label="收藏">${isFav ? '❤️' : '🤍'}</button>
       </div>
@@ -268,9 +288,17 @@
   resetFilterBtn.addEventListener('click', () => {
     currentCat = 'all';
     currentSearch = '';
+    onlyIllustrated = false;
+    onlyIllustratedBtn.classList.remove('active');
     searchInput.value = '';
     clearSearchBtn.classList.add('hidden');
     document.querySelectorAll('.cat-chip').forEach(c => c.classList.toggle('active', c.dataset.cat === 'all'));
+    renderGallery();
+  });
+
+  onlyIllustratedBtn.addEventListener('click', () => {
+    onlyIllustrated = !onlyIllustrated;
+    onlyIllustratedBtn.classList.toggle('active', onlyIllustrated);
     renderGallery();
   });
 
@@ -324,13 +352,17 @@
       : POSES_DATA.filter(p => p.category === currentOracleCat);
     const picked = pool[Math.floor(Math.random() * pool.length)];
 
+    const thumbHtml = picked.img
+      ? `<img src="${picked.img}" alt="${picked.title}" />`
+      : `<div class="oracle-picked-placeholder">${CAT_ICONS[picked.category]}</div>`;
+
     oracleResult.innerHTML = `
       <div class="oracle-picked">
-        <img src="${picked.img}" alt="${picked.title}" />
+        ${thumbHtml}
         <div class="oracle-picked-info">
           <h3>#${String(picked.id).padStart(2, '0')} ${picked.title}</h3>
           <p class="oracle-picked-cue">${picked.cue}</p>
-          <span class="oracle-picked-more">點此看完整大圖與避雷提醒 →</span>
+          <span class="oracle-picked-more">點此看完整教學與避雷提醒 →</span>
         </div>
       </div>
     `;
@@ -406,8 +438,14 @@
     const pose = modalSourceList[currentModalIndex];
     if (!pose) return;
     modalMeta.textContent = `#${String(pose.id).padStart(2, '0')} · ${CAT_LABELS[pose.category]}`;
-    modalImg.src = pose.img;
-    modalImg.alt = pose.title;
+    if (pose.img) {
+      modalImgWrap.classList.remove('hidden');
+      modalImg.src = pose.img;
+      modalImg.alt = pose.title;
+    } else {
+      modalImgWrap.classList.add('hidden');
+      modalImg.src = '';
+    }
     modalTitle.textContent = pose.title;
     modalTags.innerHTML = pose.tags.map(t => `<span class="tag-pill">#${t}</span>`).join('');
     modalCue.textContent = pose.cue;

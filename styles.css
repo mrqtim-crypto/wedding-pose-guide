@@ -315,6 +315,29 @@ html, body {
   color: var(--text-muted);
 }
 
+.meta-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mini-filter-btn {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.mini-filter-btn.active {
+  background: var(--text);
+  border-color: var(--text);
+  color: #FFFFFF;
+}
+
 .mini-text-btn {
   border: none;
   background: var(--accent-soft);
@@ -370,6 +393,59 @@ html, body {
   height: 100%;
   object-fit: cover;
   display: block;
+}
+
+/* 統一雜誌風「待補手繪圖」動作摘要視覺卡 */
+.pose-placeholder {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(155deg, #FDFBF7 0%, #F5ECE5 100%);
+  padding: 40px 12px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+}
+
+.pose-placeholder-icon {
+  font-size: 28px;
+  line-height: 1;
+}
+
+.pose-placeholder-desc {
+  font-size: 12px;
+  color: var(--text);
+  line-height: 1.45;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin: 0;
+}
+
+.pose-placeholder-tag {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--accent-dark);
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid #EAD7D1;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.oracle-picked-placeholder {
+  width: 82px;
+  height: 82px;
+  border-radius: 12px;
+  background: linear-gradient(155deg, #FDFBF7 0%, #F5ECE5 100%);
+  border: 1px solid #EAD7D1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  flex-shrink: 0;
 }
 
 /* 左上角編號徽章（順便優雅覆蓋切圖原角落小數字） */

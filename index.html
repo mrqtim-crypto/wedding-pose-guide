@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#FAF7F2" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <title>婚紗＆類婚紗 100 招姿勢圖鑑</title>
+  <title>婚紗＆類婚紗 150 招姿勢圖鑑</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -14,7 +14,7 @@
   <div id="lockScreen" class="lock-screen" aria-label="密碼驗證畫面">
     <div class="lock-card">
       <div class="lock-badge">💍 WEDDING POSE GUIDE</div>
-      <h1 class="lock-title">婚紗＆類婚紗 100 招圖鑑</h1>
+      <h1 class="lock-title">婚紗＆類婚紗 150 招圖鑑</h1>
       <p class="lock-subtitle">請輸入 4 位數專屬密碼解鎖</p>
 
       <div id="pinDots" class="pin-dots" aria-live="polite">
@@ -49,7 +49,7 @@
       <div class="header-inner">
         <div>
           <div class="header-eyebrow">WEDDING POSE GUIDE</div>
-          <h1 class="header-title">婚紗＆類婚紗 100 招</h1>
+          <h1 class="header-title">婚紗＆類婚紗 150 招</h1>
         </div>
         <button id="lockBtn" class="icon-pill-btn" type="button" title="重新鎖定">🔒 鎖定</button>
       </div>
@@ -67,18 +67,21 @@
 
         <!-- 五大分類切換列 -->
         <div class="category-bar" role="tablist" aria-label="姿勢分類">
-          <button class="cat-chip active" data-cat="all" role="tab">✨ 全部 <span class="cat-count">100</span></button>
-          <button class="cat-chip" data-cat="bride" role="tab">👰 新娘 <span class="cat-count">20</span></button>
-          <button class="cat-chip" data-cat="groom" role="tab">🤵 新郎 <span class="cat-count">20</span></button>
-          <button class="cat-chip" data-cat="couple" role="tab">💑 雙人 <span class="cat-count">20</span></button>
-          <button class="cat-chip" data-cat="group" role="tab">👨‍👩‍👧‍👦 親友合照 <span class="cat-count">20</span></button>
-          <button class="cat-chip" data-cat="fun" role="tab">🎉 有趣的 <span class="cat-count">20</span></button>
+          <button class="cat-chip active" data-cat="all" role="tab">✨ 全部 <span class="cat-count">150</span></button>
+          <button class="cat-chip" data-cat="bride" role="tab">👰 新娘 <span class="cat-count">30</span></button>
+          <button class="cat-chip" data-cat="groom" role="tab">🤵 新郎 <span class="cat-count">30</span></button>
+          <button class="cat-chip" data-cat="couple" role="tab">💑 雙人 <span class="cat-count">30</span></button>
+          <button class="cat-chip" data-cat="group" role="tab">👨‍👩‍👧‍👦 親友合照 <span class="cat-count">30</span></button>
+          <button class="cat-chip" data-cat="fun" role="tab">🎉 趣味搞怪 <span class="cat-count">30</span></button>
         </div>
       </div>
 
       <div class="result-meta">
-        <span id="resultCountText">顯示 100 組姿勢</span>
-        <button id="quickRandomBtn" class="mini-text-btn" type="button">🎲 隨機推薦一招</button>
+        <span id="resultCountText">顯示 150 組姿勢</span>
+        <div class="meta-actions">
+          <button id="onlyIllustratedBtn" class="mini-filter-btn" type="button">🎨 只看手繪圖</button>
+          <button id="quickRandomBtn" class="mini-text-btn" type="button">🎲 抽一招</button>
+        </div>
       </div>
 
       <section id="poseGrid" class="pose-grid" aria-live="polite"></section>
@@ -86,7 +89,7 @@
       <div id="emptySearchState" class="empty-state hidden">
         <div class="empty-icon">📷</div>
         <p>找不到符合條件的姿勢，試試看別的關鍵字吧！</p>
-        <button id="resetFilterBtn" class="primary-btn" type="button">顯示全部 100 組</button>
+        <button id="resetFilterBtn" class="primary-btn" type="button">顯示全部 150 組</button>
       </div>
     </main>
 
@@ -139,7 +142,7 @@
       <div id="emptyFavState" class="empty-state">
         <div class="empty-icon">🤍</div>
         <p>還沒有收藏任何必拍姿勢喔！<br>去「姿勢圖鑑」點一下愛心就能加入清單。</p>
-        <button id="goGalleryBtn" class="primary-btn" type="button">去逛 100 組姿勢圖鑑</button>
+        <button id="goGalleryBtn" class="primary-btn" type="button">去逛 150 組姿勢圖鑑</button>
       </div>
     </main>
 
@@ -173,7 +176,7 @@
       </div>
 
       <div class="modal-scroll">
-        <div class="modal-img-wrap">
+        <div id="modalImgWrap" class="modal-img-wrap">
           <img id="modalImg" src="" alt="" />
         </div>
         <h2 id="modalTitle" class="modal-title"></h2>
