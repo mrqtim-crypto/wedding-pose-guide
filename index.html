@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#FAF7F2" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>婚紗＆類婚紗 100 招姿勢圖鑑</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ==================== 密碼鎖畫面 (PIN: 0310) ==================== -->
+  <div id="lockScreen" class="lock-screen" aria-label="密碼驗證畫面">
+    <div class="lock-card">
+      <div class="lock-badge">💍 WEDDING POSE GUIDE</div>
+      <h1 class="lock-title">婚紗＆類婚紗 100 招圖鑑</h1>
+      <p class="lock-subtitle">請輸入 4 位數專屬密碼解鎖</p>
+
+      <div id="pinDots" class="pin-dots" aria-live="polite">
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+      </div>
+      <p id="pinError" class="pin-error" role="alert"></p>
+
+      <div class="keypad" role="group" aria-label="數字鍵盤">
+        <button type="button" class="key-btn" data-key="1">1</button>
+        <button type="button" class="key-btn" data-key="2">2</button>
+        <button type="button" class="key-btn" data-key="3">3</button>
+        <button type="button" class="key-btn" data-key="4">4</button>
+        <button type="button" class="key-btn" data-key="5">5</button>
+        <button type="button" class="key-btn" data-key="6">6</button>
+        <button type="button" class="key-btn" data-key="7">7</button>
+        <button type="button" class="key-btn" data-key="8">8</button>
+        <button type="button" class="key-btn" data-key="9">9</button>
+        <button type="button" class="key-btn key-action" data-key="clear">清除</button>
+        <button type="button" class="key-btn" data-key="0">0</button>
+        <button type="button" class="key-btn key-action" data-key="back">⌫</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 主應用程式 ==================== -->
+  <div id="appShell" class="app-shell hidden">
+    <!-- 頂部固定 Header -->
+    <header class="app-header">
+      <div class="header-inner">
+        <div>
+          <div class="header-eyebrow">WEDDING POSE GUIDE</div>
+          <h1 class="header-title">婚紗＆類婚紗 100 招</h1>
+        </div>
+        <button id="lockBtn" class="icon-pill-btn" type="button" title="重新鎖定">🔒 鎖定</button>
+      </div>
+    </header>
+
+    <!-- 分頁 1：姿勢圖鑑 -->
+    <main id="tab-gallery" class="tab-panel active">
+      <div class="sticky-controls">
+        <!-- 搜尋列 -->
+        <div class="search-wrap">
+          <span class="search-icon">🔍</span>
+          <input id="searchInput" type="search" placeholder="搜尋姿勢、道具、場景（如：捧花、階梯、伴郎）" autocomplete="off" />
+          <button id="clearSearchBtn" class="clear-search hidden" type="button" aria-label="清除搜尋">✕</button>
+        </div>
+
+        <!-- 五大分類切換列 -->
+        <div class="category-bar" role="tablist" aria-label="姿勢分類">
+          <button class="cat-chip active" data-cat="all" role="tab">✨ 全部 <span class="cat-count">100</span></button>
+          <button class="cat-chip" data-cat="bride" role="tab">👰 新娘 <span class="cat-count">20</span></button>
+          <button class="cat-chip" data-cat="groom" role="tab">🤵 新郎 <span class="cat-count">20</span></button>
+          <button class="cat-chip" data-cat="couple" role="tab">💑 雙人 <span class="cat-count">20</span></button>
+          <button class="cat-chip" data-cat="group" role="tab">👨‍👩‍👧‍👦 親友合照 <span class="cat-count">20</span></button>
+          <button class="cat-chip" data-cat="fun" role="tab">🎉 有趣的 <span class="cat-count">20</span></button>
+        </div>
+      </div>
+
+      <div class="result-meta">
+        <span id="resultCountText">顯示 100 組姿勢</span>
+        <button id="quickRandomBtn" class="mini-text-btn" type="button">🎲 隨機推薦一招</button>
+      </div>
+
+      <section id="poseGrid" class="pose-grid" aria-live="polite"></section>
+
+      <div id="emptySearchState" class="empty-state hidden">
+        <div class="empty-icon">📷</div>
+        <p>找不到符合條件的姿勢，試試看別的關鍵字吧！</p>
+        <button id="resetFilterBtn" class="primary-btn" type="button">顯示全部 100 組</button>
+      </div>
+    </main>
+
+    <!-- 分頁 2：互動引領口訣 -->
+    <main id="tab-cues" class="tab-panel">
+      <!-- 現場抽卡機 -->
+      <section class="oracle-card">
+        <div class="oracle-header">
+          <div>
+            <div class="oracle-eyebrow">LIVE POSE PROMPT</div>
+            <h2 class="oracle-title">🎲 現場卡關？隨機抽一招！</h2>
+          </div>
+        </div>
+        <div class="oracle-cats" id="oracleCatBar">
+          <button class="mini-chip active" data-ocat="all">不限</button>
+          <button class="mini-chip" data-ocat="bride">👰 新娘</button>
+          <button class="mini-chip" data-ocat="groom">🤵 新郎</button>
+          <button class="mini-chip" data-ocat="couple">💑 雙人</button>
+          <button class="mini-chip" data-ocat="group">👨‍👩‍👧‍👦 親友</button>
+          <button class="mini-chip" data-ocat="fun">🎉 有趣</button>
+        </div>
+        <div id="oracleResult" class="oracle-result">
+          <p class="oracle-placeholder">點擊下方按鈕，馬上抽一個姿勢與「可直接唸出來的引導台詞」！</p>
+        </div>
+        <button id="drawPoseBtn" class="primary-btn full-width" type="button">🎲 馬上抽一招靈感</button>
+      </section>
+
+      <!-- 互動引領口訣大全 -->
+      <section class="cues-container">
+        <h2 class="section-heading">📣 現場引領＆控場口訣大全</h2>
+        <div id="cueList" class="cue-list"></div>
+      </section>
+    </main>
+
+    <!-- 分頁 3：我的必拍清單 -->
+    <main id="tab-favorites" class="tab-panel">
+      <section class="fav-header-card">
+        <div>
+          <h2 class="section-heading" style="margin:0;">❤️ 我的必拍清單</h2>
+          <p id="favSubtitle" class="fav-sub">點擊卡片右上角愛心，整理專屬清單給攝影師！</p>
+        </div>
+        <div class="fav-actions">
+          <button id="copyFavBtn" class="primary-btn" type="button">📋 複製清單給攝影師</button>
+          <button id="clearFavBtn" class="ghost-btn" type="button">清空</button>
+        </div>
+      </section>
+
+      <section id="favGrid" class="pose-grid"></section>
+
+      <div id="emptyFavState" class="empty-state">
+        <div class="empty-icon">🤍</div>
+        <p>還沒有收藏任何必拍姿勢喔！<br>去「姿勢圖鑑」點一下愛心就能加入清單。</p>
+        <button id="goGalleryBtn" class="primary-btn" type="button">去逛 100 組姿勢圖鑑</button>
+      </div>
+    </main>
+
+    <!-- 底部 App 導覽列 -->
+    <nav class="bottom-nav" aria-label="主導覽列">
+      <button class="nav-item active" data-tab="gallery" type="button">
+        <span class="nav-icon">📸</span>
+        <span class="nav-label">姿勢圖鑑</span>
+      </button>
+      <button class="nav-item" data-tab="cues" type="button">
+        <span class="nav-icon">📣</span>
+        <span class="nav-label">引領口訣</span>
+      </button>
+      <button class="nav-item" data-tab="favorites" type="button">
+        <span class="nav-icon">❤️</span>
+        <span class="nav-label">我的必拍</span>
+        <span id="favBadge" class="nav-badge hidden">0</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- ==================== 姿勢詳情 Modal (Bottom Sheet) ==================== -->
+  <div id="poseModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-sheet">
+      <div class="modal-top-bar">
+        <span id="modalMeta" class="modal-meta-badge">#01 · 👰 新娘</span>
+        <div class="modal-top-actions">
+          <button id="modalFavBtn" class="modal-icon-btn" type="button" aria-label="收藏必拍">🤍</button>
+          <button id="closeModalBtn" class="modal-icon-btn" type="button" aria-label="關閉">✕</button>
+        </div>
+      </div>
+
+      <div class="modal-scroll">
+        <div class="modal-img-wrap">
+          <img id="modalImg" src="" alt="" />
+        </div>
+        <h2 id="modalTitle" class="modal-title"></h2>
+        <div id="modalTags" class="modal-tags"></div>
+
+        <div class="detail-box cue-box">
+          <div class="detail-label">📣 現場引導口訣（可直接唸出來）</div>
+          <p id="modalCue" class="cue-quote"></p>
+        </div>
+
+        <div class="detail-box">
+          <div class="detail-label">📐 動作怎麼擺</div>
+          <p id="modalHowTo"></p>
+        </div>
+
+        <div class="detail-box tip-box">
+          <div class="detail-label">💡 避雷小提醒</div>
+          <p id="modalTip"></p>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button id="prevPoseBtn" class="ghost-btn" type="button">← 上一招</button>
+        <button id="nextPoseBtn" class="primary-btn" type="button">下一招 →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast 提示 -->
+  <div id="toast" class="toast hidden" role="status"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
