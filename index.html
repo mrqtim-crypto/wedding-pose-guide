@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <title>婚紗＆類婚紗 150 招姿勢圖鑑</title>
-  <link rel="stylesheet" href="styles.css?v=20261218-2" />
+  <link rel="stylesheet" href="styles.css?v=20261218-3" />
 </head>
 <body>
   <!-- ==================== 密碼鎖畫面 (PIN: 0310) ==================== -->
@@ -48,7 +48,7 @@
     <header class="app-header">
       <div class="header-inner">
         <div>
-          <div class="header-eyebrow">WEDDING POSE GUIDE · v1.2</div>
+          <div class="header-eyebrow">WEDDING POSE GUIDE · v1.3</div>
           <h1 class="header-title">婚紗＆類婚紗 150 招</h1>
         </div>
         <div class="header-actions">
@@ -98,12 +98,46 @@
 
     <!-- 分頁 2：互動引領口訣 -->
     <main id="tab-cues" class="tab-panel">
-      <!-- 現場抽卡機 -->
+      <!-- 🎙️ 互動式現場提詞機（雙人 / 新娘 / 新郎 專屬口號） -->
+      <section class="teleprompter-card">
+        <div class="oracle-eyebrow">INTERACTIVE TELEPROMPTER</div>
+        <h2 class="oracle-title">🎙️ 現場互動提詞機（照唸不冷場）</h2>
+
+        <div class="oracle-cats" id="tpCatBar">
+          <button class="mini-chip active" data-tcat="couple">💑 雙人類婚紗</button>
+          <button class="mini-chip" data-tcat="bride">👰 新娘單獨</button>
+          <button class="mini-chip" data-tcat="groom">🤵 新郎單獨</button>
+          <button class="mini-chip" data-tcat="icebreaker">😂 破冰笑場</button>
+          <button class="mini-chip" data-tcat="group">👨‍👩‍👧‍👦 親友送客</button>
+          <button class="mini-chip" data-tcat="fun">🎉 抬新郎搞怪</button>
+        </div>
+
+        <div class="tp-stage" id="tpStage">
+          <div class="tp-meta-row">
+            <span id="tpTag" class="tp-tag">自然破冰</span>
+            <span id="tpCounter" class="tp-counter">1 / 12</span>
+          </div>
+          <h3 id="tpTitle" class="tp-title"></h3>
+          <p id="tpScript" class="tp-script"></p>
+          <div class="tp-followup-box">
+            <span class="tp-followup-label">🎬 下一步連拍銜接</span>
+            <p id="tpFollowup" class="tp-followup-text"></p>
+          </div>
+        </div>
+
+        <div class="tp-controls">
+          <button id="tpPrevBtn" class="ghost-btn" type="button">← 上一句</button>
+          <button id="tpRandBtn" class="ghost-btn" type="button">🎲 隨機</button>
+          <button id="tpNextBtn" class="primary-btn" type="button">下一句 →</button>
+        </div>
+      </section>
+
+      <!-- 現場抽姿勢卡機 -->
       <section class="oracle-card">
         <div class="oracle-header">
           <div>
             <div class="oracle-eyebrow">LIVE POSE PROMPT</div>
-            <h2 class="oracle-title">🎲 現場卡關？隨機抽一招！</h2>
+            <h2 class="oracle-title">🎲 現場卡關？隨機抽一招姿勢！</h2>
           </div>
         </div>
         <div class="oracle-cats" id="oracleCatBar">
@@ -211,7 +245,7 @@
   <!-- Toast 提示 -->
   <div id="toast" class="toast hidden" role="status"></div>
 
-  <script src="data.js?v=20261218-2"></script>
-  <script src="app.js?v=20261218-2"></script>
+  <script src="data.js?v=20261218-3"></script>
+  <script src="app.js?v=20261218-3"></script>
 </body>
 </html>

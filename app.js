@@ -24,6 +24,8 @@
   let currentSearch = '';
   let onlyIllustrated = false;
   let currentOracleCat = 'all';
+  let currentTpCat = 'couple';
+  let currentTpIndex = 0;
   let currentFilteredList = [...POSES_DATA];
   let currentModalIndex = 0;
   let favorites = loadFavorites();
@@ -49,6 +51,16 @@
   const oracleResult = document.getElementById('oracleResult');
   const drawPoseBtn = document.getElementById('drawPoseBtn');
   const cueList = document.getElementById('cueList');
+
+  const tpCatBar = document.getElementById('tpCatBar');
+  const tpTag = document.getElementById('tpTag');
+  const tpCounter = document.getElementById('tpCounter');
+  const tpTitle = document.getElementById('tpTitle');
+  const tpScript = document.getElementById('tpScript');
+  const tpFollowup = document.getElementById('tpFollowup');
+  const tpPrevBtn = document.getElementById('tpPrevBtn');
+  const tpRandBtn = document.getElementById('tpRandBtn');
+  const tpNextBtn = document.getElementById('tpNextBtn');
 
   const favGrid = document.getElementById('favGrid');
   const emptyFavState = document.getElementById('emptyFavState');
@@ -331,6 +343,52 @@
     openModal(pool, randIdx);
   });
 
+  // ==================== 互動式現場提詞機 ====================
+  function getTpList() {
+    return INTERACTIVE_CUES.filter(c => c.cat === currentTpCat);
+  }
+
+  function renderTeleprompter() {
+    const list = getTpList();
+    if (!list.length) return;
+    currentTpIndex = ((currentTpIndex % list.length) + list.length) % list.length;
+    const item = list[currentTpIndex];
+    tpTag.textContent = item.tag;
+    tpCounter.textContent = `${currentTpIndex + 1} / ${list.length}`;
+    tpTitle.textContent = item.title;
+    tpScript.textContent = item.script;
+    tpFollowup.textContent = item.followup;
+  }
+
+  tpCatBar.querySelectorAll('.mini-chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      tpCatBar.querySelectorAll('.mini-chip').forEach(c => c.classList.remove('active'));
+      chip.classList.add('active');
+      currentTpCat = chip.dataset.tcat;
+      currentTpIndex = 0;
+      renderTeleprompter();
+    });
+  });
+
+  tpPrevBtn.addEventListener('click', () => {
+    currentTpIndex -= 1;
+    renderTeleprompter();
+  });
+
+  tpNextBtn.addEventListener('click', () => {
+    currentTpIndex += 1;
+    renderTeleprompter();
+  });
+
+  tpRandBtn.addEventListener('click', () => {
+    const list = getTpList();
+    if (list.length <= 1) return;
+    let next = Math.floor(Math.random() * list.length);
+    if (next === currentTpIndex) next = (next + 1) % list.length;
+    currentTpIndex = next;
+    renderTeleprompter();
+  });
+
   // ==================== 引領口訣分頁 ====================
   function renderCues() {
     cueList.innerHTML = '';
@@ -528,6 +586,7 @@
   initLock();
   updateFavBadge();
   renderGallery();
+  renderTeleprompter();
   renderCues();
   renderFavorites();
 })();
