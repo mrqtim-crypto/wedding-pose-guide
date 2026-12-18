@@ -24,7 +24,7 @@
   let currentSearch = '';
   let onlyIllustrated = false;
   let currentOracleCat = 'all';
-  let currentTpCat = 'couple';
+  let currentTpCat = 'street';
   let currentTpIndex = 0;
   let currentFilteredList = [...POSES_DATA];
   let currentModalIndex = 0;
