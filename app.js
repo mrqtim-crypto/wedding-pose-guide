@@ -23,9 +23,6 @@
   let currentCat = 'all';
   let currentSearch = '';
   let onlyIllustrated = false;
-  let currentOracleCat = 'all';
-  let currentTpCat = 'street';
-  let currentTpIndex = 0;
   let currentFilteredList = [...POSES_DATA];
   let currentModalIndex = 0;
   let favorites = loadFavorites();
@@ -47,20 +44,7 @@
   const onlyIllustratedBtn = document.getElementById('onlyIllustratedBtn');
   const quickRandomBtn = document.getElementById('quickRandomBtn');
 
-  const oracleCatBar = document.getElementById('oracleCatBar');
-  const oracleResult = document.getElementById('oracleResult');
-  const drawPoseBtn = document.getElementById('drawPoseBtn');
   const cueList = document.getElementById('cueList');
-
-  const tpCatBar = document.getElementById('tpCatBar');
-  const tpTag = document.getElementById('tpTag');
-  const tpCounter = document.getElementById('tpCounter');
-  const tpTitle = document.getElementById('tpTitle');
-  const tpScript = document.getElementById('tpScript');
-  const tpFollowup = document.getElementById('tpFollowup');
-  const tpPrevBtn = document.getElementById('tpPrevBtn');
-  const tpRandBtn = document.getElementById('tpRandBtn');
-  const tpNextBtn = document.getElementById('tpNextBtn');
 
   const favGrid = document.getElementById('favGrid');
   const emptyFavState = document.getElementById('emptyFavState');
@@ -343,52 +327,6 @@
     openModal(pool, randIdx);
   });
 
-  // ==================== 互動式現場提詞機 ====================
-  function getTpList() {
-    return INTERACTIVE_CUES.filter(c => c.cat === currentTpCat);
-  }
-
-  function renderTeleprompter() {
-    const list = getTpList();
-    if (!list.length) return;
-    currentTpIndex = ((currentTpIndex % list.length) + list.length) % list.length;
-    const item = list[currentTpIndex];
-    tpTag.textContent = item.tag;
-    tpCounter.textContent = `${currentTpIndex + 1} / ${list.length}`;
-    tpTitle.textContent = item.title;
-    tpScript.textContent = item.script;
-    tpFollowup.textContent = item.followup;
-  }
-
-  tpCatBar.querySelectorAll('.mini-chip').forEach(chip => {
-    chip.addEventListener('click', () => {
-      tpCatBar.querySelectorAll('.mini-chip').forEach(c => c.classList.remove('active'));
-      chip.classList.add('active');
-      currentTpCat = chip.dataset.tcat;
-      currentTpIndex = 0;
-      renderTeleprompter();
-    });
-  });
-
-  tpPrevBtn.addEventListener('click', () => {
-    currentTpIndex -= 1;
-    renderTeleprompter();
-  });
-
-  tpNextBtn.addEventListener('click', () => {
-    currentTpIndex += 1;
-    renderTeleprompter();
-  });
-
-  tpRandBtn.addEventListener('click', () => {
-    const list = getTpList();
-    if (list.length <= 1) return;
-    let next = Math.floor(Math.random() * list.length);
-    if (next === currentTpIndex) next = (next + 1) % list.length;
-    currentTpIndex = next;
-    renderTeleprompter();
-  });
-
   // ==================== 引領口訣分頁 ====================
   function renderCues() {
     cueList.innerHTML = '';
@@ -418,40 +356,6 @@
       cueList.appendChild(box);
     });
   }
-
-  oracleCatBar.querySelectorAll('.mini-chip').forEach(chip => {
-    chip.addEventListener('click', () => {
-      oracleCatBar.querySelectorAll('.mini-chip').forEach(c => c.classList.remove('active'));
-      chip.classList.add('active');
-      currentOracleCat = chip.dataset.ocat;
-    });
-  });
-
-  drawPoseBtn.addEventListener('click', () => {
-    const pool = currentOracleCat === 'all'
-      ? POSES_DATA
-      : POSES_DATA.filter(p => p.category === currentOracleCat);
-    const picked = pool[Math.floor(Math.random() * pool.length)];
-
-    const thumbHtml = picked.img
-      ? `<img src="${picked.img}" alt="${picked.title}" />`
-      : `<div class="oracle-picked-placeholder">${CAT_ICONS[picked.category]}</div>`;
-
-    oracleResult.innerHTML = `
-      <div class="oracle-picked">
-        ${thumbHtml}
-        <div class="oracle-picked-info">
-          <h3>#${String(picked.id).padStart(2, '0')} ${picked.title}</h3>
-          <p class="oracle-picked-cue">${picked.cue}</p>
-          <span class="oracle-picked-more">點此看完整教學與避雷提醒 →</span>
-        </div>
-      </div>
-    `;
-    oracleResult.querySelector('.oracle-picked').addEventListener('click', () => {
-      const idx = POSES_DATA.findIndex(p => p.id === picked.id);
-      openModal(POSES_DATA, idx);
-    });
-  });
 
   // ==================== 我的必拍清單 ====================
   function renderFavorites() {
@@ -586,7 +490,6 @@
   initLock();
   updateFavBadge();
   renderGallery();
-  renderTeleprompter();
   renderCues();
   renderFavorites();
 })();
