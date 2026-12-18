@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <title>婚紗＆類婚紗 150 招姿勢圖鑑</title>
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=20261218-2" />
 </head>
 <body>
   <!-- ==================== 密碼鎖畫面 (PIN: 0310) ==================== -->
@@ -48,10 +48,13 @@
     <header class="app-header">
       <div class="header-inner">
         <div>
-          <div class="header-eyebrow">WEDDING POSE GUIDE</div>
+          <div class="header-eyebrow">WEDDING POSE GUIDE · v1.2</div>
           <h1 class="header-title">婚紗＆類婚紗 150 招</h1>
         </div>
-        <button id="lockBtn" class="icon-pill-btn" type="button" title="重新鎖定">🔒 鎖定</button>
+        <div class="header-actions">
+          <button id="refreshAppBtn" class="icon-pill-btn refresh-btn" type="button" title="強制檢查並更新至最新版本">🔄 更新</button>
+          <button id="lockBtn" class="icon-pill-btn" type="button" title="重新鎖定">🔒</button>
+        </div>
       </div>
     </header>
 
@@ -65,14 +68,14 @@
           <button id="clearSearchBtn" class="clear-search hidden" type="button" aria-label="清除搜尋">✕</button>
         </div>
 
-        <!-- 五大分類切換列 -->
+        <!-- 五大分類切換列（3×2 固定兩排，不需滑動） -->
         <div class="category-bar" role="tablist" aria-label="姿勢分類">
-          <button class="cat-chip active" data-cat="all" role="tab">✨ 全部 <span class="cat-count">150</span></button>
-          <button class="cat-chip" data-cat="bride" role="tab">👰 新娘 <span class="cat-count">30</span></button>
-          <button class="cat-chip" data-cat="groom" role="tab">🤵 新郎 <span class="cat-count">30</span></button>
-          <button class="cat-chip" data-cat="couple" role="tab">💑 雙人 <span class="cat-count">30</span></button>
-          <button class="cat-chip" data-cat="group" role="tab">👨‍👩‍👧‍👦 親友合照 <span class="cat-count">30</span></button>
-          <button class="cat-chip" data-cat="fun" role="tab">🎉 趣味搞怪 <span class="cat-count">30</span></button>
+          <button class="cat-chip active" data-cat="all" role="tab"><span>✨ 全部</span><span class="cat-count">150</span></button>
+          <button class="cat-chip" data-cat="bride" role="tab"><span>👰 新娘</span><span class="cat-count">30</span></button>
+          <button class="cat-chip" data-cat="groom" role="tab"><span>🤵 新郎</span><span class="cat-count">30</span></button>
+          <button class="cat-chip" data-cat="couple" role="tab"><span>💑 雙人</span><span class="cat-count">30</span></button>
+          <button class="cat-chip" data-cat="group" role="tab"><span>👨‍👩‍👧‍👦 親友</span><span class="cat-count">30</span></button>
+          <button class="cat-chip" data-cat="fun" role="tab"><span>🎉 趣味</span><span class="cat-count">30</span></button>
         </div>
       </div>
 
@@ -208,7 +211,7 @@
   <!-- Toast 提示 -->
   <div id="toast" class="toast hidden" role="status"></div>
 
-  <script src="data.js"></script>
-  <script src="app.js"></script>
+  <script src="data.js?v=20261218-2"></script>
+  <script src="app.js?v=20261218-2"></script>
 </body>
 </html>

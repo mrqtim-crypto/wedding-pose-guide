@@ -34,6 +34,7 @@
   const pinDots = document.getElementById('pinDots');
   const pinError = document.getElementById('pinError');
   const lockBtn = document.getElementById('lockBtn');
+  const refreshAppBtn = document.getElementById('refreshAppBtn');
 
   const searchInput = document.getElementById('searchInput');
   const clearSearchBtn = document.getElementById('clearSearchBtn');
@@ -153,6 +154,28 @@
     pinError.textContent = '';
     appShell.classList.add('hidden');
     lockScreen.classList.remove('hidden');
+  });
+
+  // 一鍵強制清除快取並更新網頁最新版本（保留登入與收藏）
+  refreshAppBtn.addEventListener('click', async () => {
+    refreshAppBtn.disabled = true;
+    refreshAppBtn.textContent = '🔄 更新中…';
+    showToast('正在檢查並更新至最新版本…');
+    try {
+      if ('caches' in window) {
+        const keys = await caches.keys();
+        await Promise.all(keys.map(k => caches.delete(k)));
+      }
+      if ('serviceWorker' in navigator) {
+        const regs = await navigator.serviceWorker.getRegistrations();
+        await Promise.all(regs.map(r => r.unregister()));
+      }
+    } catch {
+      // 忽略瀏覽器權限限制，仍執行防快取重整
+    }
+    const url = new URL(window.location.href);
+    url.searchParams.set('refresh', Date.now().toString());
+    window.location.replace(url.toString());
   });
 
   // ==================== 收藏管理 ====================
