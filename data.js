@@ -3,210 +3,210 @@
 const POSES_DATA = [
   // ==================== 👰 新娘單人 (30 組：20 組手繪圖 + 10 組新增) ====================
   {
-    id: 1, category: 'bride', title: '背對鏡頭回眸', img: 'images/poses/solo_detail_1.jpg',
+    id: 1, category: 'bride', title: '背對鏡頭回眸', img: 'images/poses/pose_001.jpg',
     howTo: '背對鏡頭展現露背、蕾絲美背與長拖尾白紗，身體不動、優雅轉頭過肩微笑。',
     cue: '「身體不要動，想像背後有人叫妳名字，輕輕轉頭微笑～」',
     tip: '轉頭時下巴微往肩膀靠並壓低一點，能有效避免雙下巴。',
     tags: ['露背', '長拖尾', '顯瘦']
   },
   {
-    id: 2, category: 'bride', title: '側身輕提裙擺', img: 'images/poses/solo_detail_2.jpg',
+    id: 2, category: 'bride', title: '側身輕提裙擺', img: 'images/poses/pose_002.jpg',
     howTo: '身體微側 45 度，一手輕捏拉起裙襬製造澎度與層次，另一手自然提著捧花。',
     cue: '「右手像公主一樣輕輕捏起裙角，左手自然垂放拿捧花！」',
     tip: '手臂稍微離開身體留出一點空隙，看起來會比貼著身體更顯瘦。',
     tags: ['45度', '裙擺', '捧花']
   },
   {
-    id: 3, category: 'bride', title: '低頭溫柔看捧花', img: 'images/poses/solo_detail_3.jpg',
+    id: 3, category: 'bride', title: '低頭溫柔看捧花', img: 'images/poses/pose_003.jpg',
     howTo: '微側身、頭紗自然垂落，視線溫柔往下看捧花並微微嘴角上揚，展現柔美側臉。',
     cue: '「眼睛往下看最漂亮的那朵花，嘴角輕輕勾起來就好～」',
     tip: '捧花拿在肚臍到腰間高度，拿太高會遮住禮服胸線與鎖骨。',
     tags: ['捧花', '頭紗', '溫柔']
   },
   {
-    id: 4, category: 'bride', title: '坐姿斜角交腿', img: 'images/poses/solo_detail_4.jpg',
+    id: 4, category: 'bride', title: '坐姿斜角交腿', img: 'images/poses/pose_004.jpg',
     howTo: '坐在沙發、椅子或階梯前端 1/3，背挺直、雙腿斜向一側交疊延伸，拉長腿部比例。',
     cue: '「只坐椅子的前三分之一，腳尖往斜前方延伸，背挺直！」',
     tip: '切忌雙腿正面直直面對鏡頭，也不要整個人往後靠死椅背。',
     tags: ['坐姿', '新娘房', '顯腿長']
   },
   {
-    id: 5, category: 'bride', title: '優雅撥髮／碰耳環', img: 'images/poses/bride_more_1.jpg',
+    id: 5, category: 'bride', title: '優雅撥髮／碰耳環', img: 'images/poses/pose_005.jpg',
     howTo: '半身特寫，微側身、單手優雅輕撥耳後髮絲或輕觸耳環，眼神看向側邊微笑。',
     cue: '「假裝在戴耳環，手指放輕、眼神看窗外微笑！」',
     tip: '手肘稍微往外張開、不要遮住臉部或胸口，手指線條放柔和。',
     tags: ['特寫', '新娘房', '氣質']
   },
   {
-    id: 6, category: 'bride', title: '雙手展開裙擺', img: 'images/poses/bride_more_2.jpg',
+    id: 6, category: 'bride', title: '雙手展開裙擺', img: 'images/poses/pose_006.jpg',
     howTo: '雙手左右輕輕提起並展開蓬裙裙擺，微微轉動身體大笑，像公主一樣俏皮靈動。',
     cue: '「雙手拉起裙擺像要轉圈一樣，看著鏡頭開心笑出來！」',
     tip: '適合澎裙或大 A-Line 禮服，雙手高度與腰齊平最自然。',
     tags: ['澎裙', '活潑', '全身']
   },
   {
-    id: 7, category: 'bride', title: '窗邊逆光側臉', img: 'images/poses/bride_more_3.jpg',
+    id: 7, category: 'bride', title: '窗邊逆光側臉', img: 'images/poses/pose_007.jpg',
     howTo: '站在飯店或棚內大面落地窗邊，側身望向窗外、一手輕扶窗框，展現柔和逆光輪廓。',
     cue: '「身體面向窗戶，想像正在等他來接妳，慢慢往窗外看～」',
     tip: '下巴微抬能讓鼻樑與下顎線條在逆光下更立體。',
     tags: ['窗邊', '逆光', '類婚紗']
   },
   {
-    id: 8, category: 'bride', title: '飄紗仙氣微風照', img: 'images/poses/bride_more_4.jpg',
+    id: 8, category: 'bride', title: '飄紗仙氣微風照', img: 'images/poses/pose_008.jpg',
     howTo: '請助理或親友輕拋長頭紗製造微風飄逸感，新娘微抬下巴閉眼感受微風或淺笑。',
     cue: '「1、2、3 拋紗！新娘閉眼深呼吸微笑，身體保持不動～」',
     tip: '拋紗瞬間身體保持穩定不亂晃，臉部表情放輕鬆最仙氣。',
     tags: ['飄紗', '頭紗', '仙氣']
   },
   {
-    id: 9, category: 'bride', title: '捧花近拍特寫', img: 'images/poses/bride_more_5.jpg',
+    id: 9, category: 'bride', title: '捧花近拍特寫', img: 'images/poses/pose_009.jpg',
     howTo: '半身特寫，雙手將捧花輕舉在胸口下方，微歪頭看向鏡頭溫柔微笑，百看不厭。',
     cue: '「把捧花微微往前送一點，頭往左邊輕輕歪 5 度微笑！」',
     tip: '捧花稍微往前伸一點點，利用視覺比例會讓臉看起來更小！',
     tags: ['特寫', '捧花', '顯臉小']
   },
   {
-    id: 10, category: 'bride', title: '階梯長拖尾大片', img: 'images/poses/bride_more_6.jpg',
+    id: 10, category: 'bride', title: '階梯長拖尾大片', img: 'images/poses/pose_010.jpg',
     howTo: '站在飯店大廳或教堂樓梯上，讓長拖尾白紗順著階梯鋪開，一手輕扶扶手回眸。',
     cue: '「手輕搭扶手，把最美的拖尾留給樓梯，回頭看我微笑！」',
     tip: '站穩後請助理將拖尾整理成扇形鋪開，氣勢直接滿分。',
     tags: ['階梯', '長拖尾', '大景']
   },
   {
-    id: 11, category: 'bride', title: '單手托腮甜笑', img: 'images/poses/bride_extra1_1.jpg',
+    id: 11, category: 'bride', title: '單手托腮甜笑', img: 'images/poses/pose_011.jpg',
     howTo: '坐在梳妝台或沙發旁，單手手指輕托下巴與臉頰，眼神看著鏡頭露出溫柔甜笑。',
     cue: '「手輕輕碰著臉頰就好，不要把肉擠起來喔，甜甜微笑～」',
     tip: '手指只是借位輕靠下顎線，千萬別把整個頭的重量壓在手上。',
     tags: ['特寫', '新娘房', '甜美']
   },
   {
-    id: 12, category: 'bride', title: '靠牆優雅微側站', img: 'images/poses/bride_extra1_2.jpg',
+    id: 12, category: 'bride', title: '靠牆優雅微側站', img: 'images/poses/pose_012.jpg',
     howTo: '單肩輕靠在素色牆面或柱子上，一腳微微前跨屈膝，眼神優雅看向畫面側邊。',
     cue: '「肩膀輕輕靠牆，前面那隻腳往前踩半步，放鬆看旁邊～」',
     tip: '非常適合飯店走廊或素色牆面，30 秒就能拍出雜誌感。',
     tags: ['走廊', '雜誌感', '顯瘦']
   },
   {
-    id: 13, category: 'bride', title: '提裙上樓梯背影', img: 'images/poses/bride_extra1_3.jpg',
+    id: 13, category: 'bride', title: '提裙上樓梯背影', img: 'images/poses/pose_013.jpg',
     howTo: '緩慢提著裙擺踏上階梯，從後方捕捉婚鞋、腳踝與白紗裙襬交織的電影感背影。',
     cue: '「慢慢走上一階，稍微停住 1 秒，讓裙擺自然垂落～」',
     tip: '記得事前換上美美的婚鞋，這張超適合當作婚禮紀錄開場圖。',
     tags: ['背影', '婚鞋', '階梯']
   },
   {
-    id: 14, category: 'bride', title: '裙擺鋪圓公主坐', img: 'images/poses/bride_extra1_4.jpg',
+    id: 14, category: 'bride', title: '裙擺鋪圓公主坐', img: 'images/poses/pose_014.jpg',
     howTo: '坐在乾淨地板或草地上，將大澎裙白紗在身周完整鋪成圓形，微抬頭微笑俯拍。',
     cue: '「像花朵一樣坐在裙擺中間，下巴微抬看上方鏡頭微笑！」',
     tip: '由攝影師站高一點俯拍，能把整件白紗的蕾絲細節拍得超夢幻。',
     tags: ['坐姿', '澎裙', '夢幻']
   },
   {
-    id: 15, category: 'bride', title: '閉眼輕聞捧花', img: 'images/poses/bride_extra1_5.jpg',
+    id: 15, category: 'bride', title: '閉眼輕聞捧花', img: 'images/poses/pose_015.jpg',
     howTo: '將捧花輕舉至鼻尖附近，閉上雙眼做出陶醉聞花香的動作，展現柔和五官與睫毛。',
     cue: '「想像花超香，輕輕吸一口氣、閉上眼睛微笑～」',
     tip: '注意捧花不要完全擋住嘴唇與鼻尖，從側面拍最唯美。',
     tags: ['捧花', '閉眼', '唯美']
   },
   {
-    id: 16, category: 'bride', title: '輕撫鎖骨與項鍊', img: 'images/poses/bride_extra1_6.jpg',
+    id: 16, category: 'bride', title: '輕撫鎖骨與項鍊', img: 'images/poses/pose_016.jpg',
     howTo: '半身微側特寫，手指輕柔觸碰鎖骨或項鍊墜飾，展現修長頸線與婚禮飾品細節。',
     cue: '「手指輕輕摸一下項鍊，肩膀往下沉放鬆，鎖骨就會超美！」',
     tip: '拍照瞬間輕輕「把肩膀往後往下壓」，鎖骨線條會立刻立體。',
     tags: ['鎖骨', '飾品', '特寫']
   },
   {
-    id: 17, category: 'bride', title: '頭紗輕遮半臉', img: 'images/poses/bride_extra2_1.jpg',
+    id: 17, category: 'bride', title: '頭紗輕遮半臉', img: 'images/poses/pose_017.jpg',
     howTo: '將薄透頭紗輕拉過下半臉，只露出溫柔彎彎的笑眼，營造猶抱琵琶半遮面的神秘美。',
     cue: '「把頭紗輕輕拉到鼻尖下，用眼睛對鏡頭放電微笑！」',
     tip: '選擇薄透單層紗效果最好，眼睛要保持明亮有神。',
     tags: ['頭紗', '眼神', '神秘感']
   },
   {
-    id: 18, category: 'bride', title: '門框探身甜笑', img: 'images/poses/bride_extra2_2.jpg',
+    id: 18, category: 'bride', title: '門框探身甜笑', img: 'images/poses/pose_018.jpg',
     howTo: '站在新娘房或走廊門框邊，一手輕扶門框、身體微微往前探出，活潑可愛看鏡頭。',
     cue: '「手扶門框，像在偷看新郎來了沒一樣，探頭笑一個！」',
     tip: '利用門框當自然畫框，構圖乾淨又很有故事感。',
     tags: ['新娘房', '俏皮', '類婚紗']
   },
   {
-    id: 19, category: 'bride', title: '穿婚鞋溫柔瞬間', img: 'images/poses/bride_extra2_3.jpg',
+    id: 19, category: 'bride', title: '穿婚鞋溫柔瞬間', img: 'images/poses/pose_019.jpg',
     howTo: '坐在床邊或椅子上微微俯身，單手輕拉高跟鞋鞋帶或整理裙擺，定格著裝儀式感。',
     cue: '「背微挺往前傾，手輕碰鞋帶定格 3 秒，眼神往下看鞋子～」',
     tip: '微微側身坐才不會正面彎腰顯駝背，腿部線條也更修長。',
     tags: ['婚鞋', '著裝', '儀式感']
   },
   {
-    id: 20, category: 'bride', title: '雙手背身後俏皮笑', img: 'images/poses/bride_extra2_4.jpg',
+    id: 20, category: 'bride', title: '雙手背身後俏皮笑', img: 'images/poses/pose_020.jpg',
     howTo: '雙手自然交握背在身後，上半身微微向前傾、歪頭對鏡頭綻放燦爛笑容，少女感滿分。',
     cue: '「雙手背後面，身體輕輕往鏡頭靠一點，露出最甜的笑容！」',
     tip: '身體微前傾能讓臉部輪廓更尖、肩膀線條更纖細。',
     tags: ['俏皮', '少女感', '顯瘦']
   },
   {
-    id: 21, category: 'bride', title: '道具遮半臉（小臉殺手）', img: null,
+    id: 21, category: 'bride', title: '道具遮半臉（小臉殺手）', img: 'images/poses/pose_021.jpg',
     howTo: '利用乾燥花、扇子、英文報紙或復古小相機輕遮半邊臉龐，只露出一隻靈動雙眼看鏡頭。',
     cue: '「把花（或報紙）舉到臉頰旁遮住一半，另一隻眼睛對鏡頭微笑！」',
     tip: '韓系冷豔感或甜美風都適用，立刻讓臉視覺小一號。',
     tags: ['道具', '顯臉小', '韓系']
   },
   {
-    id: 22, category: 'bride', title: '梳妝鏡倒影著裝拍', img: null,
+    id: 22, category: 'bride', title: '梳妝鏡倒影著裝拍', img: 'images/poses/pose_022.jpg',
     howTo: '坐在新娘房化妝鏡前補唇膏或整理頭飾，由攝影師從後方拍鏡子裡的絕美倒影。',
     cue: '「看著鏡子裡最美的自己，輕輕補一下口紅或摸一下髮飾～」',
     tip: '記得先把梳妝台上雜亂的衛生紙和飲料移開，畫面瞬間像電影。',
     tags: ['鏡子', '新娘房', '電影感']
   },
   {
-    id: 23, category: 'bride', title: '白紗配窗簾半透光', img: null,
+    id: 23, category: 'bride', title: '白紗配窗簾半透光', img: 'images/poses/pose_023.jpg',
     howTo: '輕輕拉起飯店落地窗的白色薄紗窗簾，躲在窗簾後方或輕靠窗紗微笑看陽光。',
     cue: '「手輕輕抓著薄紗窗簾，臉靠向有光的那一邊，柔柔微笑！」',
     tip: '窗簾就是最棒的天然柔光罩，膚質與氛圍感直接拉滿。',
     tags: ['窗簾', '柔光', '類婚紗']
   },
   {
-    id: 24, category: 'bride', title: '陽台欄杆微風背影', img: null,
+    id: 24, category: 'bride', title: '陽台欄杆微風背影', img: 'images/poses/pose_024.jpg',
     howTo: '雙手輕扶戶外陽台或花園欄杆，微微探身遠望風景，捕捉仙氣飄逸的側背影。',
     cue: '「手搭在欄杆上吹吹風，身體微傾看遠方，頭稍微轉側邊～」',
     tip: '手肘不要完全打直僵硬，微微彎曲看起來最優雅。',
     tags: ['陽台', '戶外', '側背影']
   },
   {
-    id: 25, category: 'bride', title: '提裙大步奔跑背影', img: null,
+    id: 25, category: 'bride', title: '提裙大步奔跑背影', img: 'images/poses/pose_025.jpg',
     howTo: '雙手提起白紗裙擺往前輕快奔跑，捕捉裙襬與頭紗在風中飛揚的自由感。',
     cue: '「提好裙子往前小跑五步！不用回頭，像逃跑新娘一樣自由！」',
     tip: '特別適合草地、海邊或飯店寬敞長廊，充滿故事張力。',
     tags: ['動態', '奔跑', '自由感']
   },
   {
-    id: 26, category: 'bride', title: '仰躺花海／草地俯拍', img: null,
+    id: 26, category: 'bride', title: '仰躺花海／草地俯拍', img: 'images/poses/pose_026.jpg',
     howTo: '優雅仰躺在草地或乾淨地毯上，裙擺與頭紗往四周散開，雙手輕放胸口或捧花微笑。',
     cue: '「躺下來放鬆，頭紗鋪成翅膀形狀，看著正上方鏡頭微笑！」',
     tip: '下巴微微往內收一點，俯拍眼神會特別清澈動人。',
     tags: ['俯拍', '草地', '夢幻']
   },
   {
-    id: 27, category: 'bride', title: '坐階梯單手托腮看側', img: null,
+    id: 27, category: 'bride', title: '坐階梯單手托腮看側', img: 'images/poses/pose_027.jpg',
     howTo: '側坐在階梯上，一手輕撐階梯、一手托腮看向鏡頭外，裙擺自然鋪滿下方台階。',
     cue: '「坐在階梯上，裙擺鋪開，手輕托下巴看左邊遠方放空～」',
     tip: '非常適合不愛直視鏡頭的新娘，文青又耐看。',
     tags: ['階梯', '坐姿', '文青']
   },
   {
-    id: 28, category: 'bride', title: '頭紗高舉逆光剪影', img: null,
+    id: 28, category: 'bride', title: '頭紗高舉逆光剪影', img: 'images/poses/pose_028.jpg',
     howTo: '雙手將透明長頭紗往兩側高舉展開，站在大面窗戶或夕陽前拍出唯美透光剪影。',
     cue: '「雙手抓著頭紗邊角往天空舉高！像蝴蝶翅膀一樣展開～」',
     tip: '逆光時輪廓會發光，拍起來像藝術畫報一樣高級。',
     tags: ['剪影', '頭紗', '藝術感']
   },
   {
-    id: 29, category: 'bride', title: '低頭整理捧花緞帶', img: null,
+    id: 29, category: 'bride', title: '低頭整理捧花緞帶', img: 'images/poses/pose_029.jpg',
     howTo: '自然站立在光影處，低頭專注整理捧花緞帶或輕撫花瓣，抓拍安靜溫柔的瞬間。',
     cue: '「假裝在整理捧花的緞帶，完全不用看鏡頭，安靜微笑就好～」',
     tip: '最零壓力的姿勢，適合剛開拍熱身時消除緊張。',
     tags: ['捧花', '自然', '熱身']
   },
   {
-    id: 30, category: 'bride', title: '單腳微抬俏皮眨眼', img: null,
+    id: 30, category: 'bride', title: '單腳微抬俏皮眨眼', img: 'images/poses/pose_030.jpg',
     howTo: '站立微側身，一手輕提裙角、一隻腳往後俏皮勾起露出一點高跟鞋，對鏡頭眨眼微笑。',
     cue: '「後腳輕輕勾起來一點點，對鏡頭眨一下眼睛笑出來！」',
     tip: '適合俏皮輕婚紗或二進禮服，活潑減齡滿分。',
@@ -215,210 +215,210 @@ const POSES_DATA = [
 
   // ==================== 🤵 新郎單人 (30 組：16 組手繪圖 + 14 組新增) ====================
   {
-    id: 31, category: 'groom', title: '插袋拉領口帥氣站', img: 'images/poses/solo_detail_5.jpg',
+    id: 31, category: 'groom', title: '插袋拉領口帥氣站', img: 'images/poses/pose_031.jpg',
     howTo: '身體微側 45 度、眼神看鏡頭外，一手插西裝褲口袋、另一手輕拉西裝外套領口。',
     cue: '「右手插口袋、左手拉一下領口，假裝剛走上紅毯看旁邊！」',
     tip: '雙腳微開與肩同寬、重心放一隻腳，避免立正站好顯僵硬。',
     tags: ['西裝', '45度', '必拍']
   },
   {
-    id: 32, category: 'groom', title: '低頭整理袖扣', img: 'images/poses/groom_pair_1.jpg',
+    id: 32, category: 'groom', title: '低頭整理袖扣', img: 'images/poses/pose_032.jpg',
     howTo: '婚禮當天著裝準備必拍！微低頭專注扣上襯衫袖扣，展現沉穩紳士魅力。',
     cue: '「慢慢扣袖扣，動作放慢 3 倍，頭微低 30 度就好別太低！」',
     tip: '頭不要低到完全看不到五官，微低角度最能凸顯鼻樑與專注神情。',
     tags: ['著裝', '袖扣', '紳士']
   },
   {
-    id: 33, category: 'groom', title: '雙手整理領結／領帶', img: 'images/poses/groom_pair_2.jpg',
+    id: 33, category: 'groom', title: '雙手整理領結／領帶', img: 'images/poses/pose_033.jpg',
     howTo: '雙手輕輕調整領結或領帶，身體微側 45 度、眼神自信微笑看鏡頭或側邊。',
     cue: '「兩手輕捏領結假裝喬正，眼神看鏡頭露出自信微笑！」',
     tip: '手肘自然微張不要夾緊身體，單排扣西裝站立時扣上第一顆即可。',
     tags: ['領結', '特寫', '帥氣']
   },
   {
-    id: 34, category: 'groom', title: '沙發沉穩帥氣坐姿', img: 'images/poses/groom_pair_3.jpg',
+    id: 34, category: 'groom', title: '沙發沉穩帥氣坐姿', img: 'images/poses/pose_034.jpg',
     howTo: '坐在單人沙發或木椅上，身體微前傾、雙手肘輕靠膝蓋或搭扶手，雙腳自然微開。',
     cue: '「坐下時先把西裝鈕扣解開，身體往前傾一點更有氣勢！」',
     tip: '坐下務必解開西裝外套鈕扣，避免布料擠成一團。',
     tags: ['坐姿', '沙發', '雜誌感']
   },
   {
-    id: 35, category: 'groom', title: '單手扣西裝鈕扣', img: 'images/poses/groom_extra1_1.jpg',
+    id: 35, category: 'groom', title: '單手扣西裝鈕扣', img: 'images/poses/pose_035.jpg',
     howTo: '站立或微邁步瞬間，單手優雅扣起西裝外套鈕扣，呈現俐落帥氣的動態抓拍感。',
     cue: '「往前走半步同時扣上鈕扣，眼神看斜前方超帥！」',
     tip: '切記只扣最上面那顆鈕扣（最後一顆永遠不扣），才是正統西裝穿法。',
     tags: ['西裝', '動態', '歐巴風']
   },
   {
-    id: 36, category: 'groom', title: '靠牆雙手插口袋', img: 'images/poses/groom_extra1_2.jpg',
+    id: 36, category: 'groom', title: '靠牆雙手插口袋', img: 'images/poses/pose_036.jpg',
     howTo: '背部或單肩輕鬆靠在牆面上，雙手自然插進西裝褲口袋，一腳微曲呈現隨性帥感。',
     cue: '「肩膀靠牆、腳微彎，雙手插口袋，假裝在拍男裝型錄！」',
     tip: '雙手插袋時可露出大拇指在口袋外，視覺上更放鬆不拘謹。',
     tags: ['靠牆', '插口袋', '酷帥']
   },
   {
-    id: 37, category: 'groom', title: '外套帥氣甩肩上', img: 'images/poses/groom_extra1_3.jpg',
+    id: 37, category: 'groom', title: '外套帥氣甩肩上', img: 'images/poses/pose_037.jpg',
     howTo: '脫下西裝外套，用一兩根手指勾住衣領輕鬆甩在肩膀上，露出白襯衫與自信笑容。',
     cue: '「外套直接甩肩上，另一手插口袋，輕鬆笑一個！」',
     tip: '非常適合外拍、戶外陽光或微風場景，輕鬆又有魅力。',
     tags: ['襯衫', '隨性', '外拍']
   },
   {
-    id: 38, category: 'groom', title: '低頭看手錶特寫', img: 'images/poses/groom_extra1_4.jpg',
+    id: 38, category: 'groom', title: '低頭看手錶特寫', img: 'images/poses/pose_038.jpg',
     howTo: '半身特寫，微微低頭調整或查看腕錶，展現成熟男人的時間儀式感與品味。',
     cue: '「看看手錶，想像快到迎娶時間了，嘴角微微上揚～」',
     tip: '手錶面朝向鏡頭方向微轉，能同時把腕錶與西裝袖口拍得超有質感。',
     tags: ['手錶', '細節', '紳士']
   },
   {
-    id: 39, category: 'groom', title: '窗邊逆光深邃側臉', img: 'images/poses/groom_extra1_5.jpg',
+    id: 39, category: 'groom', title: '窗邊逆光深邃側臉', img: 'images/poses/pose_039.jpg',
     howTo: '站在落地窗邊側身望向窗外，利用自然側光勾勒輪廓，不用笑也能拍出電影質感。',
     cue: '「不用看鏡頭，望向窗外放空 3 秒，酷酷的就好！」',
     tip: '最適合平常面對鏡頭容易尷尬、不太愛笑的新郎！',
     tags: ['窗邊', '不笑也帥', '類婚紗']
   },
   {
-    id: 40, category: 'groom', title: '手拿捧花等待新娘', img: 'images/poses/groom_extra1_6.jpg',
+    id: 40, category: 'groom', title: '手拿捧花等待新娘', img: 'images/poses/pose_040.jpg',
     howTo: '雙手自然拿著新娘捧花在胸前或腰間，面帶溫柔期待笑容，為迎娶／First Look 暖身。',
     cue: '「拿著捧花，想像門打開新娘走進來的樣子，微笑～」',
     tip: '捧花高度在腰際附近，微微向鏡頭傾斜讓花面清楚入鏡。',
     tags: ['捧花', '迎娶', '溫柔']
   },
   {
-    id: 41, category: 'groom', title: '雙手抱胸自信微笑', img: 'images/poses/groom_extra2_1.jpg',
+    id: 41, category: 'groom', title: '雙手抱胸自信微笑', img: 'images/poses/pose_041.jpg',
     howTo: '身體微側 30 度，雙手自然交疊抱在胸前，挺胸收腹對鏡頭展現穩重大方的笑容。',
     cue: '「身體微轉、雙手抱胸，肩膀放低不要聳肩，自信笑！」',
     tip: '雙手抱胸時手掌輕搭手臂外側，別把西裝袖子擠皺。',
     tags: ['大方', '正面', '穩重']
   },
   {
-    id: 42, category: 'groom', title: '階梯隨性歐巴坐姿', img: 'images/poses/groom_extra2_2.jpg',
+    id: 42, category: 'groom', title: '階梯隨性歐巴坐姿', img: 'images/poses/pose_042.jpg',
     howTo: '坐在飯店或戶外階梯上，雙腳一高一低錯開擺放，單手前臂輕靠膝蓋，輕鬆看鏡頭。',
     cue: '「一腳踩高一階、一腳踩低一階，手搭膝蓋，韓劇男主角感！」',
     tip: '雙腳高低錯開能讓整體比例更修長，記得解開西裝鈕扣。',
     tags: ['階梯', '韓系', '坐姿']
   },
   {
-    id: 43, category: 'groom', title: '綁鞋帶／穿皮鞋瞬間', img: 'images/poses/groom_extra2_3.jpg',
+    id: 43, category: 'groom', title: '綁鞋帶／穿皮鞋瞬間', img: 'images/poses/pose_043.jpg',
     howTo: '坐在床邊或椅子上微微俯身整理皮鞋鞋帶，記錄婚禮早晨從容準備的儀式感。',
     cue: '「低頭假裝拉緊鞋帶，動作停住 2 秒讓相機抓拍！」',
     tip: '從側面 45 度角拍最俐落，也能避開正面彎腰的角度。',
     tags: ['著裝', '皮鞋', '儀式感']
   },
   {
-    id: 44, category: 'groom', title: '輕撫下巴／推眼鏡', img: 'images/poses/groom_extra2_4.jpg',
+    id: 44, category: 'groom', title: '輕撫下巴／推眼鏡', img: 'images/poses/pose_044.jpg',
     howTo: '半身特寫，單手食指與拇指輕觸下巴或輕推眼鏡框，眼神帶點斯文與溫柔笑意。',
     cue: '「手輕輕摸一下下巴（或推一下眼鏡），眼神看鏡頭微笑！」',
     tip: '給雙手找一個極自然的支點，瞬間告別手足無措。',
     tags: ['特寫', '斯文', '自然']
   },
   {
-    id: 45, category: 'groom', title: '走廊大步走來抓拍', img: 'images/poses/groom_extra2_5.jpg',
+    id: 45, category: 'groom', title: '走廊大步走來抓拍', img: 'images/poses/pose_045.jpg',
     howTo: '在飯店長廊或戶外步道自然大步往前走，一手微插袋或自然擺動，由低角度連拍。',
     cue: '「不要看地上，眼睛看鏡頭前方自然走過來，像走伸展台！」',
     tip: '攝影師稍微蹲低拍攝，直接幫新郎拉出 185 公分大長腿。',
     tags: ['動態', '走廊', '大長腿']
   },
   {
-    id: 46, category: 'groom', title: '整理胸花溫柔特寫', img: 'images/poses/groom_extra2_6.jpg',
+    id: 46, category: 'groom', title: '整理胸花溫柔特寫', img: 'images/poses/pose_046.jpg',
     howTo: '半身特寫，單手輕輕撫整左胸西裝領口上的鮮花胸花，眼神看向側邊微笑。',
     cue: '「右手輕碰一下左邊胸花，身體微微轉側，自然微笑～」',
     tip: '讓胸花與西裝細節一起成為焦點，畫面乾淨又有質感。',
     tags: ['胸花', '細節', '特寫']
   },
   {
-    id: 47, category: 'groom', title: '帥氣過肩回眸', img: null,
+    id: 47, category: 'groom', title: '帥氣過肩回眸', img: 'images/poses/pose_047.jpg',
     howTo: '身體微微背向鏡頭、單手插袋，聽到口令後俐落轉頭過肩看向鏡頭微笑。',
     cue: '「身體先背對我，數到三轉頭回眸笑一個！」',
     tip: '下巴微微往肩膀收，眼神聚焦鏡頭超有魅力。',
     tags: ['回眸', '帥氣', '顯瘦']
   },
   {
-    id: 48, category: 'groom', title: '單手靠椅背放鬆站', img: null,
+    id: 48, category: 'groom', title: '單手靠椅背放鬆站', img: 'images/poses/pose_048.jpg',
     howTo: '站在高背椅或欄杆旁，一手自然搭在椅背上、重心放一側腳，展現從容紳士感。',
     cue: '「手直接搭在椅背上，身體稍微斜靠，輕鬆看鏡頭！」',
     tip: '善用現場家具當支撐點，整個人的姿勢會瞬間放鬆下來。',
     tags: ['道具', '放鬆', '棚拍']
   },
   {
-    id: 49, category: 'groom', title: '舉香檳杯致意', img: null,
+    id: 49, category: 'groom', title: '舉香檳杯致意', img: 'images/poses/pose_049.jpg',
     howTo: '單手高舉香檳杯對著鏡頭微微致意，臉上綻放開心笑容，慶祝人生重要時刻。',
     cue: '「舉杯敬鏡頭，像在說 Cheers 一樣笑出來！」',
     tip: '酒杯舉到約肩膀到臉頰旁的位置，不要擋住自己的臉。',
     tags: ['香檳', '慶祝', '自然']
   },
   {
-    id: 50, category: 'groom', title: '插袋開懷大笑', img: null,
+    id: 50, category: 'groom', title: '插袋開懷大笑', img: 'images/poses/pose_050.jpg',
     howTo: '雙手自然插進西裝褲口袋，想著一件最開心的事直接笑出聲，抓拍最真實的模樣。',
     cue: '「雙手插口袋，大聲笑出『哈哈哈』三個字，笑越開越自然！」',
     tip: '真的發出笑聲時眼角會自然彎起，完全告別假笑。',
     tags: ['大笑', '自然', '破冰']
   },
   {
-    id: 51, category: 'groom', title: '鏡前打領帶倒影', img: null,
+    id: 51, category: 'groom', title: '鏡前打領帶倒影', img: 'images/poses/pose_051.jpg',
     howTo: '站在飯店落地鏡或梳妝鏡前專注打領帶，由攝影師透過鏡子捕捉側臉與背影雙視角。',
     cue: '「看著鏡子慢慢整理領帶，專注就好不用看相機！」',
     tip: '超有 007 紳士電影感，是新郎著裝紀錄必收畫面。',
     tags: ['鏡子', '著裝', '電影感']
   },
   {
-    id: 52, category: 'groom', title: '禮車旁紳士開門', img: null,
+    id: 52, category: 'groom', title: '禮車旁紳士開門', img: 'images/poses/pose_052.jpg',
     howTo: '站在迎娶禮車旁，一手輕扶車門把、身體微側微笑看鏡頭，霸氣又紳士。',
     cue: '「手搭在車門把上，身體靠車身微側，像拍豪車廣告！」',
     tip: '迎娶出發前 30 秒就能拍完，超帥又有紀念價值。',
     tags: ['禮車', '迎娶', '帥氣']
   },
   {
-    id: 53, category: 'groom', title: '手捧婚戒盒特寫', img: null,
+    id: 53, category: 'groom', title: '手捧婚戒盒特寫', img: 'images/poses/pose_053.jpg',
     howTo: '雙手或單手打開戒指盒微傾朝向鏡頭，背景是新郎微虛化的溫柔笑容。',
     cue: '「把戒指盒打開往鏡頭微微送過來，人在後面溫柔微笑～」',
     tip: '淺景深拍起來超有故事感，戒指與笑容一次收進畫面。',
     tags: ['戒指盒', '細節', '故事感']
   },
   {
-    id: 54, category: 'groom', title: '脫外套捲袖口瞬間', img: null,
+    id: 54, category: 'groom', title: '脫外套捲袖口瞬間', img: 'images/poses/pose_054.jpg',
     howTo: '只穿白襯衫與西裝褲，低頭帥氣地把襯衫袖子往上捲一折，展現俐落男人味。',
     cue: '「慢慢把左邊袖子捲起來，眼神往下看袖口，酷酷的！」',
     tip: '外拍換場或宴客後輕鬆拍攝時超適合，隨性又迷人。',
     tags: ['白襯衫', '隨性', '男人味']
   },
   {
-    id: 55, category: 'groom', title: '低角度仰拍霸氣站', img: null,
+    id: 55, category: 'groom', title: '低角度仰拍霸氣站', img: 'images/poses/pose_055.jpg',
     howTo: '攝影師蹲低往上拍，新郎站定微側身、單手拉西裝衣襬或插袋，氣場直接破表。',
     cue: '「挺胸站穩看斜上方，下巴別抬太高，拍出總裁氣勢！」',
     tip: '背景搭配挑高飯店大廳、拱門或藍天白雲效果無敵。',
     tags: ['仰拍', '氣場', '大長腿']
   },
   {
-    id: 56, category: 'groom', title: '手拿墨鏡隨性微笑', img: null,
+    id: 56, category: 'groom', title: '手拿墨鏡隨性微笑', img: 'images/poses/pose_056.jpg',
     howTo: '單手拿著墨鏡輕輕搭在西裝口袋或嘴角旁，露出輕鬆迷人的壞笑或暖笑。',
     cue: '「把墨鏡拿在手上隨意靠在胸口，眼神看鏡頭放鬆笑！」',
     tip: '不想戴墨鏡擋住眼睛時，把墨鏡當手持道具一樣超加分。',
     tags: ['墨鏡', '道具', '隨性']
   },
   {
-    id: 57, category: 'groom', title: '雙手整理西裝衣領', img: null,
+    id: 57, category: 'groom', title: '雙手整理西裝衣領', img: 'images/poses/pose_057.jpg',
     howTo: '雙手同時抓住兩側西裝翻領輕輕往下一拉整平，眼神直視鏡頭展現霸氣自信。',
     cue: '「兩手抓住西裝領子往下輕拉一下，定格看鏡頭！」',
     tip: '這個動作會自然把肩膀打開挺直，整個人顯得超挺拔。',
     tags: ['西裝', '挺拔', '經典']
   },
   {
-    id: 58, category: 'groom', title: '雙手插袋看地面思考', img: null,
+    id: 58, category: 'groom', title: '雙手插袋看地面思考', img: 'images/poses/pose_058.jpg',
     howTo: '雙手插口袋微微低頭看地面斜前方，嘴角帶一絲淺淺笑意，呈現韓系憂鬱文青感。',
     cue: '「雙手插口袋，視線看斜前方地板，想著開心的事淺笑～」',
     tip: '完全不用對鏡頭擠笑容，零尷尬、出片率超高。',
     tags: ['韓系', '不看鏡頭', '文青']
   },
   {
-    id: 59, category: 'groom', title: '倚靠陽台／欄杆遠望', img: null,
+    id: 59, category: 'groom', title: '倚靠陽台／欄杆遠望', img: 'images/poses/pose_059.jpg',
     howTo: '背靠或側靠在陽台欄杆上，雙手輕搭欄杆、一腳微交叉，放鬆望向遠方景色。',
     cue: '「靠在欄杆上吹吹風，腳自然交叉站，看旁邊風景就好！」',
     tip: '飯店露台、海邊木棧道或花園欄杆都超好發揮。',
     tags: ['欄杆', '戶外', '放鬆']
   },
   {
-    id: 60, category: 'groom', title: '手拿誓詞卡專注閱讀', img: null,
+    id: 60, category: 'groom', title: '手拿誓詞卡專注閱讀', img: 'images/poses/pose_060.jpg',
     howTo: '婚禮儀式前拿著手寫誓詞本低頭默唸，捕捉既緊張又深情的真實瞬間。',
     cue: '「打開你的誓詞小本子默唸一遍，想像等一下唸給她聽～」',
     tip: '婚禮紀錄最珍貴的情感畫面之一，真實度滿分。',
@@ -427,210 +427,210 @@ const POSES_DATA = [
 
   // ==================== 💑 雙人互動 (30 組：全數 30 組統一手繪插圖！) ====================
   {
-    id: 61, category: 'couple', title: '牽手漫步邊走邊聊', img: 'images/poses/couple_poses_1.jpg',
+    id: 61, category: 'couple', title: '牽手漫步邊走邊聊', img: 'images/poses/pose_061.jpg',
     howTo: '像平常約會一樣十指緊扣往前慢慢走，邊走邊聊天互看微笑，由攝影師連拍抓動態。',
     cue: '「當作在逛街約會，牽手慢慢走過來，互相問對方待會想吃什麼！」',
     tip: '步伐放慢、不要低頭看地板，最能拍出自然不擺拍的氛圍。',
     tags: ['動態', '最自然', '必拍']
   },
   {
-    id: 62, category: 'couple', title: '背後環抱溫馨依偎', img: 'images/poses/couple_poses_2.jpg',
+    id: 62, category: 'couple', title: '背後環抱溫馨依偎', img: 'images/poses/pose_062.jpg',
     howTo: '新郎從身後輕輕環抱新娘腰部，雙手交疊；新娘微微側頭看鏡頭或回頭看新郎。',
     cue: '「新郎從後面輕輕抱住她，下巴靠在她頭旁邊，兩個人一起微笑～」',
     tip: '新郎肩膀放鬆別聳肩，手輕放不要把禮服勒皺。',
     tags: ['顯瘦', '溫馨', '必拍']
   },
   {
-    id: 63, category: 'couple', title: '閉眼額頭相貼', img: 'images/poses/couple_poses_3.jpg',
+    id: 63, category: 'couple', title: '閉眼額頭相貼', img: 'images/poses/pose_063.jpg',
     howTo: '兩人面對面閉上眼睛，額頭輕貼額頭、鼻尖靠近，雙手輕搭彼此肩膀與腰間。',
     cue: '「兩個人閉上眼睛，額頭輕輕靠在一起，深呼吸感受彼此～」',
     tip: '記得只是借位輕碰，不要用力壓在一起以免擠扁鼻頭。',
     tags: ['浪漫', '不尷尬', '氛圍感']
   },
   {
-    id: 64, category: 'couple', title: '對視 3 秒笑場', img: 'images/poses/couple_poses_4.jpg',
+    id: 64, category: 'couple', title: '對視 3 秒笑場', img: 'images/poses/pose_064.jpg',
     howTo: '面對面近距離互看 3 秒自然笑出來，新娘可俏皮用一手輕遮嘴角，生動又甜美。',
     cue: '「面對面互看 3 秒不准笑！誰先笑出來就贏了～」',
     tip: '遮嘴時手指放鬆微彎，不要整個手掌蓋住妝容。',
     tags: ['大笑', '破冰', '甜美']
   },
   {
-    id: 65, category: 'couple', title: '深情輕吻額頭', img: 'images/poses/couple_poses_5.jpg',
+    id: 65, category: 'couple', title: '深情輕吻額頭', img: 'images/poses/pose_065.jpg',
     howTo: '新郎低頭輕親新娘額頭，新娘閉眼微笑、雙手捧著捧花，畫面溫柔充滿保護感。',
     cue: '「新郎輕輕親她的額頭停住 3 秒，新娘閉眼享受微笑！」',
     tip: '動作放慢停留 2～3 秒讓相機清楚對焦，新娘下巴微抬更美。',
     tags: ['親吻', '捧花', '經典']
   },
   {
-    id: 66, category: 'couple', title: '45 度時尚雜誌感', img: 'images/poses/couple_poses_6.jpg',
+    id: 66, category: 'couple', title: '45 度時尚雜誌感', img: 'images/poses/pose_066.jpg',
     howTo: '兩人身體皆微側 45 度站立、不看鏡頭，同時望向畫面側邊遠方，呈現高級冷豔風。',
     cue: '「都不要笑！兩個一起往右前方看遠處，拍 Vogue 封面！」',
     tip: '眼神要有定點焦距，背挺直、氣場立刻提升。',
     tags: ['雜誌感', '韓系', '不笑也美']
   },
   {
-    id: 67, category: 'couple', title: '頭紗底下深情對視', img: 'images/poses/couple_dynamic_3.jpg',
+    id: 67, category: 'couple', title: '頭紗底下深情對視', img: 'images/poses/pose_067.jpg',
     howTo: '將長頭紗蓋在兩人頭上，躲在薄透頭紗裡近距離互看微笑，夢幻度直接破表。',
     cue: '「一起躲進頭紗裡說悄悄話，眼睛看著對方微笑！」',
     tip: '請旁人把頭紗兩側稍微拉開製造空間感，透光拍起來像仙境。',
     tags: ['頭紗', '夢幻', '必拍']
   },
   {
-    id: 68, category: 'couple', title: '並肩靠肩坐姿', img: 'images/poses/couple_dynamic_4.jpg',
+    id: 68, category: 'couple', title: '並肩靠肩坐姿', img: 'images/poses/pose_068.jpg',
     howTo: '兩人並肩坐在長椅、沙發或階梯上，新娘把頭輕靠在新郎肩膀上，牽著手微笑。',
     cue: '「牽著手坐在一起，新娘頭輕輕靠在新郎肩膀上閉眼休息～」',
     tip: '輕靠借位即可，避免壓扁臉頰或讓新郎肩膀傾斜。',
     tags: ['坐姿', '溫馨', '日常感']
   },
   {
-    id: 69, category: 'couple', title: '牽手婚戒細節特寫', img: 'images/poses/solo_detail_6.jpg',
+    id: 69, category: 'couple', title: '牽手婚戒細節特寫', img: 'images/poses/pose_069.jpg',
     howTo: '兩人雙手輕疊在白紗蕾絲上，自然露出無名指上的求婚戒與對戒，婚禮紀錄必收。',
     cue: '「手輕輕疊在裙擺上，無名指微露出來，手指放鬆不要僵硬～」',
     tip: '手指微彎最修長，拍前可先擦護手霜讓手部狀態更好。',
     tags: ['婚戒', '細節', '特寫']
   },
   {
-    id: 70, category: 'couple', title: '單膝下跪求婚重現', img: 'images/poses/groom_pair_4.jpg',
+    id: 70, category: 'couple', title: '單膝下跪求婚重現', img: 'images/poses/pose_070.jpg',
     howTo: '新郎單膝跪地遞出捧花或牽起新娘的手，新娘驚喜掩嘴微笑，重現求婚感動瞬間。',
     cue: '「新郎單膝跪下再求一次婚！新娘假裝超驚喜捂嘴笑！」',
     tip: '新郎跪地時背部挺直不駝背，視線往上專注看著新娘。',
     tags: ['求婚', '故事感', '必拍']
   },
   {
-    id: 71, category: 'couple', title: '階梯高低差對視', img: 'images/poses/groom_pair_5.jpg',
+    id: 71, category: 'couple', title: '階梯高低差對視', img: 'images/poses/pose_071.jpg',
     howTo: '新娘站高一階、新郎站低一階（或反之），兩人牽手微笑互看，讓畫面更有立體層次。',
     cue: '「新娘站高一階，兩個人牽著手互相凝視微笑！」',
     tip: '很適合身高差較大的新人，白紗順著台階垂落超優雅。',
     tags: ['階梯', '層次感', '類婚紗']
   },
   {
-    id: 72, category: 'couple', title: '捧花遮吻可愛借位', img: 'images/poses/groom_pair_6.jpg',
+    id: 72, category: 'couple', title: '捧花遮吻可愛借位', img: 'images/poses/pose_072.jpg',
     howTo: '兩人靠近親吻，新娘舉起捧花巧妙遮住嘴唇，只露出彎彎笑眼，可愛又不害羞！',
     cue: '「用捧花擋住嘴巴偷偷親一下，眼睛要笑得彎彎的喔！」',
     tip: '捧花不要舉太高擋住眼睛，兩人稍微側臉靠鏡頭效果最好。',
     tags: ['捧花', '借位', '害羞推薦']
   },
   {
-    id: 73, category: 'couple', title: '挽手並肩經典合照', img: 'images/poses/bride_extra2_5.jpg',
+    id: 73, category: 'couple', title: '挽手並肩經典合照', img: 'images/poses/pose_073.jpg',
     howTo: '新娘輕挽新郎手臂，兩人身體微微向內靠攏、面帶溫柔笑容看鏡頭，最耐看的大方構圖。',
     cue: '「新娘挽住他的手，兩個人肩膀微微往中間靠，一起看鏡頭微笑！」',
     tip: '長輩最愛、放謝卡或放大照絕對不會出錯的經典站姿。',
     tags: ['經典', '放大照', '大方']
   },
   {
-    id: 74, category: 'couple', title: '新娘背後環抱新郎', img: 'images/poses/bride_extra2_6.jpg',
+    id: 74, category: 'couple', title: '新娘背後環抱新郎', img: 'images/poses/pose_074.jpg',
     howTo: '角色互換！新娘從背後輕輕抱住新郎，下巴靠在新郎肩旁甜笑，新郎輕覆她的手。',
     cue: '「這次換新娘從後面抱住他，像無尾熊一樣靠在他肩上笑！」',
     tip: '互動超有愛，新娘側臉露出來顯得臉超小。',
     tags: ['反轉甜蜜', '擁抱', '可愛']
   },
   {
-    id: 75, category: 'couple', title: '雙手相牽慢舞對望', img: 'images/poses/couple_extra1_1.jpg',
+    id: 75, category: 'couple', title: '雙手相牽慢舞對望', img: 'images/poses/pose_075.jpg',
     howTo: '面對面牽起彼此雙手，像跳慢舞一樣微微左右搖擺，專注看著對方微笑。',
     cue: '「想像現場放著慢歌，牽著雙手輕輕左右搖擺、看對方！」',
     tip: '稍微拉開半步距離，能同時拍出兩人的全身線條與禮服剪裁。',
     tags: ['慢舞', '浪漫', '全身']
   },
   {
-    id: 76, category: 'couple', title: '紳士輕吻手背', img: 'images/poses/couple_extra1_2.jpg',
+    id: 76, category: 'couple', title: '紳士輕吻手背', img: 'images/poses/pose_076.jpg',
     howTo: '新郎微微欠身、雙手捧起新娘的手輕吻手背，新娘溫柔微笑低頭看著他，宛如童話故事。',
     cue: '「王子親吻公主的手背！新郎微彎腰停住 2 秒，新娘溫柔看他～」',
     tip: '新娘另一手可輕提裙擺，畫面立刻充滿歐式宮廷氛圍。',
     tags: ['騎士風', '童話', '浪漫']
   },
   {
-    id: 77, category: 'couple', title: '偷親臉頰看鏡頭', img: 'images/poses/couple_extra1_3.jpg',
+    id: 77, category: 'couple', title: '偷親臉頰看鏡頭', img: 'images/poses/pose_077.jpg',
     howTo: '新郎側頭輕親新娘臉頰，新娘不看新郎、直接對著鏡頭露出幸福燦爛的甜笑。',
     cue: '「新郎親臉頰，新娘不要轉頭，直接對著鏡頭笑得最開心！」',
     tip: '新郎輕碰臉頰就好不要壓扁臉，甜度滿分又超自然。',
     tags: ['親臉頰', '甜度滿分', '必拍']
   },
   {
-    id: 78, category: 'couple', title: '階梯前後依偎坐姿', img: 'images/poses/couple_extra1_4.jpg',
+    id: 78, category: 'couple', title: '階梯前後依偎坐姿', img: 'images/poses/pose_078.jpg',
     howTo: '新郎坐在高一階、新娘坐在低一階靠進新郎懷裡，新郎雙手自然環抱新娘。',
     cue: '「新郎坐後面當靠背，新娘舒服靠在他胸口，兩人一起微笑～」',
     tip: '白紗裙擺順著台階垂下，兩人互動親密又超級顯瘦。',
     tags: ['階梯', '坐姿', '親密']
   },
   {
-    id: 79, category: 'couple', title: '走廊靠牆深情壁咚', img: 'images/poses/couple_extra1_5.jpg',
+    id: 79, category: 'couple', title: '走廊靠牆深情壁咚', img: 'images/poses/pose_079.jpg',
     howTo: '新娘輕靠牆面或門框，新郎單手撐牆微傾身靠近，兩人近距離深情互看微笑。',
     cue: '「新郎手撐牆壁靠近她，兩個人眼神鎖定對方，甜笑！」',
     tip: '飯店走廊或牆角就能拍，光影一打下來超有偶像劇張力。',
     tags: ['走廊', '偶像劇', '類婚紗']
   },
   {
-    id: 80, category: 'couple', title: '牽手背影走向遠方', img: 'images/poses/couple_extra1_6.jpg',
+    id: 80, category: 'couple', title: '牽手背影走向遠方', img: 'images/poses/pose_080.jpg',
     howTo: '兩人背對鏡頭牽手緩步往前走，長拖尾白紗自然拖曳在後，宛如電影美好結局。',
     cue: '「不用回頭，兩個人牽著手往前慢慢走，享受屬於你們的時刻！」',
     tip: '超級適合當作婚紗照或婚禮紀錄相本的最後一頁收尾！',
     tags: ['背影', '電影感', '收尾必拍']
   },
   {
-    id: 81, category: 'couple', title: '轉圈起舞裙擺飛揚', img: 'images/poses/couple_dynamic_1.jpg',
+    id: 81, category: 'couple', title: '轉圈起舞裙擺飛揚', img: 'images/poses/pose_081.jpg',
     howTo: '新郎單手高舉牽住新娘，新娘原地開懷轉圈讓白紗裙擺大幅旋轉展開。',
     cue: '「新郎手舉高當軸心，新娘大方轉一圈，笑得越開心越美！」',
     tip: '多轉兩次讓攝影師抓拍裙擺最圓、最飛揚的那一瞬間。',
     tags: ['轉圈', '動態', '活潑']
   },
   {
-    id: 82, category: 'couple', title: '甜蜜背背開懷大笑', img: 'images/poses/couple_dynamic_2.jpg',
+    id: 82, category: 'couple', title: '甜蜜背背開懷大笑', img: 'images/poses/pose_082.jpg',
     howTo: '新郎輕鬆背起新娘，新娘雙手環抱新郎脖子、把臉湊近新郎開心大笑。',
     cue: '「新郎背起來！新娘身體往前貼近他的臉，兩個一起大笑！」',
     tip: '輕婚紗、A-Line 或便服最適合，新郎記得先做好暖身！',
     tags: ['背背', '互動', '甜笑']
   },
   {
-    id: 83, category: 'couple', title: '俏皮雙手捧臉', img: 'images/poses/couple_dynamic_5.jpg',
+    id: 83, category: 'couple', title: '俏皮雙手捧臉', img: 'images/poses/pose_083.jpg',
     howTo: '新娘用雙手輕輕捧住新郎臉頰，兩人近距離相視而笑，萌感爆棚。',
     cue: '「新娘雙手捧住他的臉，像在看可愛大狗狗一樣笑著看他！」',
     tip: '輕捧下顎線就好，不會把新郎臉擠變形又超有愛。',
     tags: ['可愛', '捧臉', '近拍']
   },
   {
-    id: 84, category: 'couple', title: '牽手奔跑電影感', img: 'images/poses/couple_dynamic_6.jpg',
+    id: 84, category: 'couple', title: '牽手奔跑電影感', img: 'images/poses/pose_084.jpg',
     howTo: '新娘微微領先半步牽著新郎往前輕快小跑，裙擺飄動、兩人開懷大笑。',
     cue: '「假裝剛私奔成功！牽著手往前小跑，邊跑邊笑不要看地板！」',
     tip: '小碎步輕跑就好，避免踩到長裙擺，畫面洋溢滿滿青春感。',
     tags: ['奔跑', '動態', '電影感']
   },
   {
-    id: 85, category: 'couple', title: '雙人合體大愛心', img: 'images/poses/fun_extra1_1.jpg',
+    id: 85, category: 'couple', title: '雙人合體大愛心', img: 'images/poses/pose_085.jpg',
     howTo: '兩人各自舉起外側手臂在頭頂合體比出一個超大愛心，面帶燦爛笑容看鏡頭。',
     cue: '「舉起外側的手在頭頂碰在一起，比一個超大愛心笑一個！」',
     tip: '超可愛又零難度，放社群發文或做婚禮小卡都超吸睛。',
     tags: ['愛心', '可愛', '零難度']
   },
   {
-    id: 86, category: 'couple', title: '剪刀石頭布猜拳互動', img: 'images/poses/fun_extra1_2.jpg',
+    id: 86, category: 'couple', title: '剪刀石頭布猜拳互動', img: 'images/poses/pose_086.jpg',
     howTo: '兩人面對面認真玩「剪刀石頭布」，輸的人做懊惱表情、贏的人歡呼大笑！',
     cue: '「現在來真的！剪刀石頭布，贏的以後管財務，表情要浮誇！」',
     tip: '百分之百能拍出毫無演戲痕跡的自然爆笑表情！',
     tags: ['猜拳', '破冰神器', '自然']
   },
   {
-    id: 87, category: 'couple', title: '霸氣公主抱大笑', img: 'images/poses/fun_extra1_3.jpg',
+    id: 87, category: 'couple', title: '霸氣公主抱大笑', img: 'images/poses/pose_087.jpg',
     howTo: '新郎展現臂力一把橫抱起新娘，新娘雙手環抱新郎脖子、小腿俏皮微翹開懷大笑。',
     cue: '「1、2、3 抱起來！新娘腳稍微翹起來一點，兩個人開心大笑！」',
     tip: '抱起後稍微停住 3 秒讓攝影師連拍，新郎臉部記得別憋氣喔！',
     tags: ['公主抱', '霸氣', '必拍']
   },
   {
-    id: 88, category: 'couple', title: '背對背酷帥特務風', img: 'images/poses/fun_extra1_4.jpg',
+    id: 88, category: 'couple', title: '背對背酷帥特務風', img: 'images/poses/pose_088.jpg',
     howTo: '兩人背靠背站立、雙手抱胸，一起擺出最酷最自信的特務表情，帥氣又帶點幽默。',
     cue: '「背靠背抱胸，兩個人都是特務！酷酷的不要笑場喔！」',
     tip: '拍完酷酷版後通常下一秒就會破功大笑，順便連笑場版一起收下！',
     tags: ['裝酷', '反差感', '特務風']
   },
   {
-    id: 89, category: 'couple', title: '借位把對方捧在手心', img: 'images/poses/fun_extra1_5.jpg',
+    id: 89, category: 'couple', title: '借位把對方捧在手心', img: 'images/poses/pose_089.jpg',
     howTo: '利用遠近借位，新娘在前景伸平手掌，新郎站在遠處擺出跳躍或敬禮動作，像被捧在手心！',
     cue: '「新娘手伸平別動，新郎往後退 10 大步，跳起來或舉手敬禮！」',
     tip: '戶外廣場或大草地最容易成功，趣味度與話題性滿分。',
     tags: ['借位', '創意', '外拍']
   },
   {
-    id: 90, category: 'couple', title: '門後／柱子後探頭偷看', img: 'images/poses/fun_extra1_6.jpg',
+    id: 90, category: 'couple', title: '門後／柱子後探頭偷看', img: 'images/poses/pose_090.jpg',
     howTo: '兩人分別躲在門框或柱子兩側，同時探出頭來對鏡頭露出古靈精怪的可愛笑容。',
     cue: '「兩個人躲在柱子後面，數到三一起探出頭來偷看我！」',
     tip: '新娘房門口、飯店走廊柱子或樹幹旁隨手就能拍出超萌畫面。',
@@ -639,210 +639,210 @@ const POSES_DATA = [
 
   // ==================== 👨‍👩‍👧‍👦 親友合照 (30 組：6 組手繪圖 + 24 組新增) ====================
   {
-    id: 91, category: 'group', title: '送客背板好友比 Ya／愛心', img: 'images/poses/group_friends_1.jpg',
+    id: 91, category: 'group', title: '送客背板好友比 Ya／愛心', img: 'images/poses/pose_091.jpg',
     howTo: '新人站正中間，好友們緊靠在兩側一起比手指愛心或 Ya，笑容燦爛大方看鏡頭。',
     cue: '「大家往中間靠緊一點！1、2、3 一起比手指愛心笑一個！」',
     tip: '送客最實用第一名！提醒兩側親友身體微微朝中間側身，畫面更緊密。',
     tags: ['送客', '好友', '最常用']
   },
   {
-    id: 92, category: 'group', title: '全員指向新人歡呼', img: 'images/poses/group_friends_2.jpg',
+    id: 92, category: 'group', title: '全員指向新人歡呼', img: 'images/poses/pose_092.jpg',
     howTo: '兩側親友全部伸手指向正中間的新人並露出驚喜歡呼表情，新人大方微笑享受焦點。',
     cue: '「所有人都把手指向中間這對主角！表情要超驚喜超嗨喔！」',
     tip: '一秒化解好友站成一排像罰站的尷尬，視覺焦點瞬間集中。',
     tags: ['送客', '活潑', '焦點']
   },
   {
-    id: 93, category: 'group', title: '新人親吻、好友害羞遮眼', img: 'images/poses/group_friends_3.jpg',
+    id: 93, category: 'group', title: '新人親吻、好友害羞遮眼', img: 'images/poses/pose_093.jpg',
     howTo: '新人在中間甜蜜親吻，兩側好友配合演出「害羞遮眼睛、捂嘴偷看」的浮誇反應。',
     cue: '「中間親下去！旁邊的快遮眼睛、假裝不能看但從指縫偷看！」',
     tip: '婚禮送客或伴郎伴娘必拍梗圖，全場都會笑翻！',
     tags: ['有梗', '親吻', '好友']
   },
   {
-    id: 94, category: 'group', title: '人多必用：前後排錯落大合照', img: 'images/poses/group_friends_4.jpg',
+    id: 94, category: 'group', title: '人多必用：前後排錯落大合照', img: 'images/poses/pose_094.jpg',
     howTo: '超過 8 人以上合照時，前排親友半蹲或單膝跪地，後排站立並露出頭，人人不擋臉。',
     cue: '「前排麻煩半蹲一下，後排找前面兩個人頭中間的空隙露臉！」',
     tip: '「找前面兩個人的肩膀縫隙站」是團體照不擋臉的黃金法則。',
     tags: ['大合照', '同學會', '不擋臉']
   },
   {
-    id: 95, category: 'group', title: '宴客桌邊舉杯乾杯', img: 'images/poses/group_friends_5.jpg',
+    id: 95, category: 'group', title: '宴客桌邊舉杯乾杯', img: 'images/poses/pose_095.jpg',
     howTo: '逐桌敬酒時，新人與該桌親友一起高舉酒杯微笑看鏡頭，記錄最熱鬧的祝福瞬間。',
     cue: '「大家舉起酒杯！杯子不要擋住臉喔，一起喊乾杯看鏡頭！」',
     tip: '提醒大家酒杯舉到下巴下方高度就好，才不會擋住每個人的笑臉。',
     tags: ['敬酒', '桌邊', '婚宴']
   },
   {
-    id: 96, category: 'group', title: '蹲下與可愛花童互動', img: 'images/poses/group_friends_6.jpg',
+    id: 96, category: 'group', title: '蹲下與可愛花童互動', img: 'images/poses/pose_096.jpg',
     howTo: '新人一起蹲低到與花童平視的高度，牽起小手聊天微笑，捕捉純真超萌的畫面。',
     cue: '「新郎新娘蹲下來跟小朋友一樣高，一起看鏡頭笑一個！」',
     tip: '平視角度能讓小朋友最有安全感，也最容易拍到孩子自然笑容。',
     tags: ['花童', '小朋友', '超萌']
   },
   {
-    id: 97, category: 'group', title: '父母蓋頭紗溫馨時刻', img: null,
+    id: 97, category: 'group', title: '父母蓋頭紗溫馨時刻', img: 'images/poses/pose_097.jpg',
     howTo: '拜別或出嫁前，爸媽親手為女兒蓋上頭紗、輕撫肩膀，定格最動人的親情瞬間。',
     cue: '「動作放慢喔，爸爸媽媽慢慢把頭紗拉下來，給女兒一個微笑～」',
     tip: '提醒父母站兩側不要完全背對鏡頭，讓攝影師拍到三人的表情。',
     tags: ['父母', '蓋頭紗', '感動']
   },
   {
-    id: 98, category: 'group', title: '雙方父母經典全家福', img: null,
+    id: 98, category: 'group', title: '雙方父母經典全家福', img: 'images/poses/pose_098.jpg',
     howTo: '新人居中、雙方父母分站兩側，身體微微向內靠攏、雙手交疊在身前，端莊大氣。',
     cue: '「長輩站兩邊靠近新人，手輕疊在前面，一起開心看鏡頭！」',
     tip: '婚禮最重要的一張全家福，建議在開席前妝髮最完整時先拍。',
     tags: ['全家福', '父母', '必拍']
   },
   {
-    id: 99, category: 'group', title: '挽著爸爸的手進場', img: null,
+    id: 99, category: 'group', title: '挽著爸爸的手進場', img: 'images/poses/pose_099.jpg',
     howTo: '新娘溫柔挽著爸爸的手臂緩步前行，兩人互看微笑或對鏡頭露出幸福神情。',
     cue: '「挽好爸爸的手，慢慢走不要急，爸爸轉頭看看今天最美的女兒！」',
     tip: '交手前先在紅毯起點停 3 秒拍一張靜態合照，超級值得珍藏。',
     tags: ['爸爸', '進場', '溫馨']
   },
   {
-    id: 100, category: 'group', title: '母女貼臉親密合照', img: null,
+    id: 100, category: 'group', title: '母女貼臉親密合照', img: 'images/poses/pose_100.jpg',
     howTo: '新娘與媽媽肩並肩、臉頰輕輕相貼，手牽著手對鏡頭微笑，展現母女間的細膩情感。',
     cue: '「媽媽跟女兒臉輕輕靠在一起，像姊妹一樣笑一個！」',
     tip: '很多媽媽拍照會害羞僵硬，請新娘主動挽住或靠過去最自然。',
     tags: ['媽媽', '母女', '親密']
   },
   {
-    id: 101, category: 'group', title: '雙親同時親吻臉頰', img: null,
+    id: 101, category: 'group', title: '雙親同時親吻臉頰', img: 'images/poses/pose_101.jpg',
     howTo: '爸媽一左一右同時親吻新娘（或新郎）臉頰，被親的主角開懷大笑，幸福感爆棚。',
     cue: '「爸爸媽媽同時親左邊跟右邊！主角笑出來看鏡頭～」',
     tip: '若長輩比較害羞，也可以改成同時比愛心或輕搭肩膀一樣溫馨。',
     tags: ['父母', '親吻', '超溫馨']
   },
   {
-    id: 102, category: 'group', title: '全家人一起比愛心', img: null,
+    id: 102, category: 'group', title: '全家人一起比愛心', img: 'images/poses/pose_102.jpg',
     howTo: '拍完端莊版全家福後，立刻加拍一張「全員比大愛心／手指愛心」的活潑版本！',
     cue: '「端莊的拍完了！現在全家人一起比愛心，笑出聲音來！」',
     tip: '通常第二張放鬆後的笑容，都會比第一張正式照更自然好看。',
     tags: ['全家福', '活潑', '愛心']
   },
   {
-    id: 103, category: 'group', title: '新娘與伴娘團一字排開', img: null,
+    id: 103, category: 'group', title: '新娘與伴娘團一字排開', img: 'images/poses/pose_103.jpg',
     howTo: '新娘居中、伴娘團分站兩側一字排開，先看鏡頭微笑，下一秒全員轉頭互看大笑。',
     cue: '「姊妹們先看鏡頭笑，數到三大家一起轉頭看新娘大笑！」',
     tip: '伴娘禮服色系統一、手拿捧花或手腕花，拍出來就像時尚畫報。',
     tags: ['伴娘', '閨蜜', '必拍']
   },
   {
-    id: 104, category: 'group', title: '伴娘團圍繞整理白紗', img: null,
+    id: 104, category: 'group', title: '伴娘團圍繞整理白紗', img: 'images/poses/pose_104.jpg',
     howTo: '伴娘們圍繞在新娘身邊，有人幫忙拉裙擺、有人整理頭紗或看捧花，眾星拱月感。',
     cue: '「伴娘們圍過來假裝幫新娘整理裙子跟頭紗，一邊聊天大笑！」',
     tip: '新娘房或飯店走廊就能拍，自然又有姊妹情深的畫面感。',
     tags: ['伴娘', '新娘房', '互動']
   },
   {
-    id: 105, category: 'group', title: '新郎與伴郎團 V 字型帥站', img: null,
+    id: 105, category: 'group', title: '新郎與伴郎團 V 字型帥站', img: 'images/poses/pose_105.jpg',
     howTo: '新郎站最前面居中，伴郎團呈 V 字型往左右後方展開，全部單手插袋酷帥看鏡頭。',
     cue: '「新郎站 C 位！伴郎排 V 字型全部插口袋，擺出男團專輯封面臉！」',
     tip: '先拍一張酷酷不笑版，再拍一張全員大笑版，帥度破表。',
     tags: ['伴郎', '酷帥', '男團風']
   },
   {
-    id: 106, category: 'group', title: '伴郎伴娘夾道拱門歡呼', img: null,
+    id: 106, category: 'group', title: '伴郎伴娘夾道拱門歡呼', img: 'images/poses/pose_106.jpg',
     howTo: '伴郎伴娘分列兩側高舉雙手或鼓掌歡呼，新人牽手從中間開心走過或停在中央親吻。',
     cue: '「兩邊舉手歡呼拍手！新人在中間牽手走過來停住親一下！」',
     tip: '戶外證婚或宴客廳外走廊拍起來氣勢十足、歡樂感滿滿。',
     tags: ['伴郎伴娘', '歡呼', '大景']
   },
   {
-    id: 107, category: 'group', title: '閨蜜背影秀捧花', img: null,
+    id: 107, category: 'group', title: '閨蜜背影秀捧花', img: 'images/poses/pose_107.jpg',
     howTo: '新娘與伴娘們背對鏡頭並肩站在一起，將捧花輕輕拿在身後腰際，展現禮服美背與頭紗。',
     cue: '「姊妹們轉過去背對我，捧花全部放在身後，頭稍微靠在一起！」',
     tip: '超級唯美又不看臉，即使剛哭完或還沒補妝也能拍出大片。',
     tags: ['伴娘', '背影', '唯美']
   },
   {
-    id: 108, category: 'group', title: '全員大步走來揮手', img: null,
+    id: 108, category: 'group', title: '全員大步走來揮手', img: 'images/poses/pose_108.jpg',
     howTo: '新人與好友們排成一排牽手或並肩往前大步走，一邊對鏡頭熱情揮手大笑。',
     cue: '「不要站著不動！全部人一起往前走三步，大力揮手打招呼！」',
     tip: '動態連拍能讓每個人的笑容都超自然，零僵硬感。',
     tags: ['動態', '好友', '歡樂']
   },
   {
-    id: 109, category: 'group', title: '好友勾肩搭背擠一起大笑', img: null,
+    id: 109, category: 'group', title: '好友勾肩搭背擠一起大笑', img: 'images/poses/pose_109.jpg',
     howTo: '最鐵的好友們互相勾肩搭背、把頭全部往中間擠在一起，張嘴大笑或喊乾杯。',
     cue: '「全部人頭往中間擠！誰臉離中間最遠誰買單，1、2、3 笑！」',
     tip: '特別適合大學死黨、球友或公司同事，感情好壞一眼就看得出來！',
     tags: ['死黨', '送客', '超熱鬧']
   },
   {
-    id: 110, category: 'group', title: '三代同堂牽手傳承', img: null,
+    id: 110, category: 'group', title: '三代同堂牽手傳承', img: 'images/poses/pose_110.jpg',
     howTo: '邀請阿公阿嬤坐在正中間椅子上，父母與新人圍繞在身旁牽手微笑，溫馨感人。',
     cue: '「阿公阿嬤坐中間最尊榮，大家圍過來手搭在長輩肩上笑一個！」',
     tip: '長輩體力有限，記得優先安排坐姿拍攝，這張絕對是傳家寶。',
     tags: ['阿公阿嬤', '三代同堂', '傳承']
   },
   {
-    id: 111, category: 'group', title: '伴娘團圍圈俯拍捧花', img: null,
+    id: 111, category: 'group', title: '伴娘團圍圈俯拍捧花', img: 'images/poses/pose_111.jpg',
     howTo: '新娘與伴娘們圍成一圈，將所有捧花集中放在圓心，大家一起把頭湊進圈內看鏡頭笑。',
     cue: '「花全部靠在一起！大家把頭伸出來看著正上方（或正下方）笑！」',
     tip: '構圖超有創意，每張笑臉都被花朵包圍超夢幻。',
     tags: ['伴娘', '捧花', '創意構圖']
   },
   {
-    id: 112, category: 'group', title: '伴郎團幫新郎整理西裝', img: null,
+    id: 112, category: 'group', title: '伴郎團幫新郎整理西裝', img: 'images/poses/pose_112.jpg',
     howTo: '伴郎們圍著新郎幫忙整理領結、別胸花、拍西裝肩線，重現出戰前的熱血兄弟情。',
     cue: '「伴郎們幫忙喬領結、別胸花，新郎站中間露出自信笑！」',
     tip: '迎娶出發前在飯店房間拍起來超級有故事感。',
     tags: ['伴郎', '著裝', '兄弟情']
   },
   {
-    id: 113, category: 'group', title: '兄弟排隊碰拳致意', img: null,
+    id: 113, category: 'group', title: '兄弟排隊碰拳致意', img: 'images/poses/pose_113.jpg',
     howTo: '新郎與伴郎兄弟們站成一排，全員往前伸出拳頭碰拳或對鏡頭比讚，帥氣熱血。',
     cue: '「兄弟們一起伸手碰拳！臉上笑開來，恭喜他今天畢業！」',
     tip: '男生不知道手放哪裡時，這招最自然完全不尷尬。',
     tags: ['兄弟', '熱血', '自然']
   },
   {
-    id: 114, category: 'group', title: '姊妹晨袍／睡衣派對', img: null,
+    id: 114, category: 'group', title: '姊妹晨袍／睡衣派對', img: 'images/poses/pose_114.jpg',
     howTo: '婚禮早晨穿統一晨袍坐在床上或沙發上舉香檳碰杯聊天，拍出美式閨蜜電影感。',
     cue: '「大家擠在床上拿著香檳杯，碰杯聊天大笑不要看鏡頭！」',
     tip: '妝髮剛完成、換白紗前 10 分鐘最適合拍這組。',
     tags: ['晨袍', '閨蜜', '新娘房']
   },
   {
-    id: 115, category: 'group', title: '高舉仙女棒星空通道', img: null,
+    id: 115, category: 'group', title: '高舉仙女棒星空通道', img: 'images/poses/pose_115.jpg',
     howTo: '戶外晚宴送客時，親友排兩列高舉點燃的仙女棒，新人在火光通道中擁吻或牽手走過。',
     cue: '「仙女棒舉高一點注意安全！新人在中間慢慢走停住親一下！」',
     tip: '務必選較長的仙女棒才有足夠時間拍攝，晚宴壓軸絕美！',
     tags: ['仙女棒', '晚宴', '浪漫壓軸']
   },
   {
-    id: 116, category: 'group', title: '階梯錯落時尚團拍', img: null,
+    id: 116, category: 'group', title: '階梯錯落時尚團拍', img: 'images/poses/pose_116.jpg',
     howTo: '利用飯店大階梯讓伴郎伴娘或親友各自站、坐在不同階梯上，像歐美雜誌大片般錯落。',
     cue: '「不要站成一排！有人坐高階、有人站低階，新人站中間！」',
     tip: '高低錯落能讓每個人的服裝與臉龐都清楚展現。',
     tags: ['階梯', '雜誌感', '團體']
   },
   {
-    id: 117, category: 'group', title: '戶外草地野餐乾杯', img: null,
+    id: 117, category: 'group', title: '戶外草地野餐乾杯', img: 'images/poses/pose_117.jpg',
     howTo: '美式戶外婚禮必拍！親友們拿著香檳或飲品圍在草地上隨性聊天舉杯大笑。',
     cue: '「當作開派對！拿著飲料互相乾杯大笑，享受陽光～」',
     tip: '攝影師穿插抓拍自然互動，比立正站好生動一百倍。',
     tags: ['美式婚禮', '草地', '派對']
   },
   {
-    id: 118, category: 'group', title: '進場夾道撒花瓣祝福', img: null,
+    id: 118, category: 'group', title: '進場夾道撒花瓣祝福', img: 'images/poses/pose_118.jpg',
     howTo: '新人走過紅毯或證婚步道時，兩側賓客齊聲歡呼並往空中拋撒花瓣，捕捉滿滿祝福。',
     cue: '「賓客請往高空撒花瓣不要往臉丟喔！新人抬頭大笑往前走！」',
     tip: '新人切記放慢腳步、抬頭看前方微笑，就能拍到史詩級神照。',
     tags: ['紅毯', '花瓣', '進場']
   },
   {
-    id: 119, category: 'group', title: '新人背後擁抱、親友圍繞看', img: null,
+    id: 119, category: 'group', title: '新人背後擁抱、親友圍繞看', img: 'images/poses/pose_119.jpg',
     howTo: '新人在前景甜蜜相擁，親友們在後方半弧形微笑注視著兩人，溫馨又有層次感。',
     cue: '「新人在前面抱緊緊，後面親友全部看著新人微笑鼓掌！」',
     tip: '利用前景與後景的景深，把祝福的眼神全部留存下來。',
     tags: ['溫馨', '景深', '祝福']
   },
   {
-    id: 120, category: 'group', title: '全員大合照高舉雙手歡呼', img: null,
+    id: 120, category: 'group', title: '全員大合照高舉雙手歡呼', img: 'images/poses/pose_120.jpg',
     howTo: '宴會尾聲或戶外證婚結束，全場賓客一起舉高雙手朝鏡頭歡呼大喊「新婚快樂」！',
     cue: '「全場大合照！數到三全部人高舉雙手大喊『新婚快樂』！」',
     tip: '攝影師站高處廣角俯拍，整場婚禮最震撼的大團圓紀念照！',
@@ -851,210 +851,210 @@ const POSES_DATA = [
 
   // ==================== 🎉 趣味搞怪 (30 組：抬新郎、搶婚、反差萌、親友大亂鬥！) ====================
   {
-    id: 121, category: 'fun', title: '伴郎團「高舉抬新郎」歡呼', img: null,
+    id: 121, category: 'fun', title: '伴郎團「高舉抬新郎」歡呼', img: 'images/poses/pose_121.jpg',
     howTo: '伴郎們合力把新郎橫向高高舉起，新郎張開雙手大笑，兄弟們一起看鏡頭歡呼！',
     cue: '「兄弟們把新郎扛起來！1、2、3 舉高高，全部人張嘴歡呼！」',
     tip: '務必確認人數足夠且站穩安全，新郎核心稍微繃緊比較好抬喔！',
     tags: ['抬新郎', '伴郎', '必拍搞笑']
   },
   {
-    id: 122, category: 'fun', title: '「抬豬式」四肢懸空抬新郎', img: null,
+    id: 122, category: 'fun', title: '「抬豬式」四肢懸空抬新郎', img: 'images/poses/pose_122.jpg',
     howTo: '兩位伴郎抬手、兩位伴郎抬腳把新郎大字型懸空抬起，新郎演生無可戀、伴郎演超嫌棄重！',
     cue: '「新郎表情要痛苦掙扎！伴郎們露出『這貨怎麼這麼重』的表情！」',
     tip: '笑果第一名的伴郎必玩招！注意離地高度安全、酒後勿試。',
     tags: ['抬新郎', '爆笑', '表情包']
   },
   {
-    id: 123, category: 'fun', title: '「帝王抬轎」伴郎扛椅抬新郎', img: null,
+    id: 123, category: 'fun', title: '「帝王抬轎」伴郎扛椅抬新郎', img: 'images/poses/pose_123.jpg',
     howTo: '新郎霸氣坐在穩固椅子上揮手出巡，四位伴郎扛椅腳演腰痠背痛、雙腿發抖的痛苦面具！',
     cue: '「新郎演皇帝超跩揮手！旁邊轎夫們快演出快扛不住的崩潰臉！」',
     tip: '選實木穩固椅子並僅微離地 10 公分借位即可，安全又超有戲！',
     tags: ['抬新郎', '帝王轎', '反差搞笑']
   },
   {
-    id: 124, category: 'fun', title: '伴郎「拋高高」空中飛翔連拍', img: null,
+    id: 124, category: 'fun', title: '伴郎「拋高高」空中飛翔連拍', img: 'images/poses/pose_124.jpg',
     howTo: '伴郎團排兩排手臂交扣，喊 1、2、3 合力把新郎往空中拋起，攝影師高速連拍驚慌飛翔瞬間！',
     cue: '「抓穩接住喔！1、2、3 拋起來！新郎手腳張開演嚇到飛起來！」',
     tip: '限戶外草皮或挑高無吊燈空間，且必須確保大家完全清醒安全！',
     tags: ['抬新郎', '拋高高', '高速連拍']
   },
   {
-    id: 125, category: 'fun', title: '伴郎「疊羅漢」壓榨新郎', img: null,
+    id: 125, category: 'fun', title: '伴郎「疊羅漢」壓榨新郎', img: 'images/poses/pose_125.jpg',
     howTo: '新郎趴在最下面露出快被壓扁吐舌頭表情，伴郎們依序疊上去對鏡頭比 Ya 耍帥！',
     cue: '「新郎演快斷氣吐舌頭！上面的兄弟擺出最帥的臉看鏡頭！」',
     tip: '大家用手肘撐地分攤重量，別真的把新郎壓扁啦！',
     tags: ['伴郎', '疊羅漢', '超有梗']
   },
   {
-    id: 126, category: 'fun', title: '「拔河搶婚」伴娘拉新娘、伴郎拉新郎', img: null,
+    id: 126, category: 'fun', title: '「拔河搶婚」伴娘拉新娘、伴郎拉新郎', img: 'images/poses/pose_126.jpg',
     howTo: '伴娘們死命往左拉新娘、伴郎們死命往右拉新郎，新人在中間緊緊牽手不放、表情浮誇！',
     cue: '「兩邊用力往外拉！新人在中間演死都不放手的八點檔表情！」',
     tip: '身體往外側大幅度傾斜更有張力，伴郎伴娘一起玩超嗨！',
     tags: ['拔河', '伴郎伴娘', '情境劇']
   },
   {
-    id: 127, category: 'fun', title: '「伴娘搶新郎」新娘抱胸冷眼看戲', img: null,
+    id: 127, category: 'fun', title: '「伴娘搶新郎」新娘抱胸冷眼看戲', img: 'images/poses/pose_127.jpg',
     howTo: '伴娘們集體拉住新郎衣角、領帶作勢搶走新郎；新娘站一旁雙手抱胸冷眼揮手說「送妳們」！',
     cue: '「伴娘們快把新郎拖走！新娘抱胸一臉『這男的送你們了』的表情！」',
     tip: '反差笑果超強，迎娶闖關或戶外拍起來人人笑翻。',
     tags: ['搶婚', '伴娘', '神反差']
   },
   {
-    id: 128, category: 'fun', title: '「女王與小跟班」跪地搥腿扇風', img: null,
+    id: 128, category: 'fun', title: '「女王與小跟班」跪地搥腿扇風', img: 'images/poses/pose_128.jpg',
     howTo: '新娘霸氣坐中間椅子當女王，新郎與伴郎團全穿西裝在旁跪地搥腿、扇風、遞高跟鞋！',
     cue: '「女王坐好擺出最跩的臉！新郎跟伴郎快過來搥腿扇風伺候！」',
     tip: '性別反差萌爆表，新娘朋友看到絕對狂讚！',
     tags: ['女王', '伴郎', '反差萌']
   },
   {
-    id: 129, category: 'fun', title: '伴郎團「嬌羞少女風」反差萌', img: null,
+    id: 129, category: 'fun', title: '伴郎團「嬌羞少女風」反差萌', img: 'images/poses/pose_129.jpg',
     howTo: '人高馬大的伴郎們一字排開，集體擺出內八字腳、托腮、咬手指、比愛心嬌羞動作！',
     cue: '「猛男們全部內八站好！手托腮裝最可愛的少女，新郎在中間翻白眼！」',
     tip: '反差越大越好笑，保證成為全場最經典表情包！',
     tags: ['伴郎', '少女風', '爆笑反差']
   },
   {
-    id: 130, category: 'fun', title: '「搶救新郎」平底鍋／拖鞋制裁', img: null,
+    id: 130, category: 'fun', title: '「搶救新郎」平底鍋／拖鞋制裁', img: 'images/poses/pose_130.jpg',
     howTo: '新郎與伴郎集體抱頭跪地求饒，新娘與伴娘團手拿平底鍋、玩具狼牙棒或拖鞋霸氣制裁！',
     cue: '「男生全部抱頭求饒！女生拿道具擺出最兇的表情！」',
     tip: '迎娶闖關結束立刻拍一張，記錄新郎過關斬將的血淚史。',
     tags: ['闖關', '懲罰', '道具']
   },
   {
-    id: 131, category: 'fun', title: '全員「黑幫墨鏡大佬風」', img: null,
+    id: 131, category: 'fun', title: '全員「黑幫墨鏡大佬風」', img: 'images/poses/pose_131.jpg',
     howTo: '新人與伴郎伴娘全員戴上黑墨鏡不笑，新娘站 C 位拿捧花當老大，拍出電影海報感！',
     cue: '「墨鏡戴起來全部不准笑！新娘是大姐頭，其他人演保鑣！」',
     tip: '調成低彩度或黑白濾鏡直接變身好萊塢大片。',
     tags: ['墨鏡', '黑幫風', '伴郎伴娘']
   },
   {
-    id: 132, category: 'fun', title: '丟捧花「瘋狂搶奪」連拍', img: null,
+    id: 132, category: 'fun', title: '丟捧花「瘋狂搶奪」連拍', img: 'images/poses/pose_132.jpg',
     howTo: '新娘背對大家奮力拋出捧花，後方伴娘與單身好友高高跳起、伸長手表情超浮誇搶接！',
     cue: '「不要客氣！1、2、3 丟！大家跳起來表情要演得像搶頭香！」',
     tip: '攝影師從伴娘側前方連拍，同時抓到新娘背影與好友們的爆笑表情。',
     tags: ['丟捧花', '伴娘', '連拍']
   },
   {
-    id: 133, category: 'fun', title: '「太閃了！」親友戴墨鏡／演暈倒', img: null,
+    id: 133, category: 'fun', title: '「太閃了！」親友戴墨鏡／演暈倒', img: 'images/poses/pose_133.jpg',
     howTo: '新人在中間大方親吻放閃，周圍親友誇張戴上墨鏡、捂胸口演昏倒或雙手遮眼！',
     cue: '「中間放閃親下去！旁邊親友快演『眼睛要瞎了、受不了暈倒』！」',
     tip: '比單純站著看新人親吻有趣 10 倍，送客背板也能玩！',
     tags: ['放閃', '親友互動', '浮誇']
   },
   {
-    id: 134, category: 'fun', title: '親友身體拼「巨型愛心」', img: null,
+    id: 134, category: 'fun', title: '親友身體拼「巨型愛心」', img: 'images/poses/pose_134.jpg',
     howTo: '伴郎伴娘或好友躺在草地上用手腳拼成一個超大愛心，新人站或躺在愛心正中央！',
     cue: '「大家圍成愛心形狀躺好，新人進到愛心正中間牽手微笑！」',
     tip: '需從高樓陽台或空拍機俯拍，視覺震撼度滿分。',
     tags: ['巨型愛心', '俯拍', '草地']
   },
   {
-    id: 135, category: 'fun', title: '全員同步「騰空大跳躍」', img: null,
+    id: 135, category: 'fun', title: '全員同步「騰空大跳躍」', img: 'images/poses/pose_135.jpg',
     howTo: '新人與伴郎伴娘、好友們排成一排，喊 1、2、3 同時往上跳起，抓拍全體離地歡呼！',
     cue: '「預備 1、2、3 跳！跳起來的時候臉要看鏡頭笑，腳往後勾更高！」',
     tip: '攝影師低角度仰拍，看起來會像飛到半空中一樣超嗨。',
     tags: ['跳躍', '大合照', '青春']
   },
   {
-    id: 136, category: 'fun', title: '親友拉「催婚／快發紅包」布條', img: null,
+    id: 136, category: 'fun', title: '親友拉「催婚／快發紅包」布條', img: 'images/poses/pose_136.jpg',
     howTo: '好友在背景高舉自製搞笑紅布條（如「終於嫁出去了」「紅包拿來」），新人在前面一本正經！',
     cue: '「後面布條拉直高舉！前面新人裝沒看到、擺出最唯美浪漫的表情！」',
     tip: '前面越唯美、後面越搞怪，強烈反差讓所有人一看就笑噴。',
     tags: ['紅布條', '反差搞笑', '好友']
   },
   {
-    id: 137, category: 'fun', title: '新娘拉領帶「跟我回家」', img: null,
+    id: 137, category: 'fun', title: '新娘拉領帶「跟我回家」', img: 'images/poses/pose_137.jpg',
     howTo: '新娘俏皮抓著新郎領帶往前拉走，新郎配合做出被牽著走的無奈又寵溺笑容！',
     cue: '「新娘抓好領帶往前拉！新郎演『好啦都聽老婆的』寵溺笑！」',
     tip: '超經典家庭地位宣言，單拍雙人或讓親友在後面起鬨都超好玩。',
     tags: ['拉領帶', '家庭地位', '可愛']
   },
   {
-    id: 138, category: 'fun', title: '新娘單手「拎耳朵」新郎求饒', img: null,
+    id: 138, category: 'fun', title: '新娘單手「拎耳朵」新郎求饒', img: 'images/poses/pose_138.jpg',
     howTo: '新娘優雅微笑單手輕捏新郎耳朵（借位），新郎順勢歪頭露出誇張求饒表情！',
     cue: '「新娘輕輕借位捏耳朵笑得超甜！新郎演『老婆我錯了』的表情！」',
     tip: '借位輕捏別真的用力扭，甜中帶梗超討喜。',
     tags: ['拎耳朵', '借位', '搞笑']
   },
   {
-    id: 139, category: 'fun', title: '男女角色大互換', img: null,
+    id: 139, category: 'fun', title: '男女角色大互換', img: 'images/poses/pose_139.jpg',
     howTo: '新郎拿著捧花夾腿擺出嬌羞少女姿勢，新娘雙手插腰擺出霸氣大佬姿勢，笑果爆表！',
     cue: '「角色互換！新郎拿捧花演害羞新娘，新娘插腰演霸氣總裁！」',
     tip: '很適合印在謝卡背面或放進婚禮輪播彩蛋。',
     tags: ['角色互換', '反差萌', '彩蛋']
   },
   {
-    id: 140, category: 'fun', title: '「盲盒姿勢卡」現場抽籤挑戰', img: null,
+    id: 140, category: 'fun', title: '「盲盒姿勢卡」現場抽籤挑戰', img: 'images/poses/pose_140.jpg',
     howTo: '準備搞笑姿勢小卡片（如奇怪瑜珈、金雞獨立、鬼臉），新人與親友抽到什麼就無條件盲擺！',
     cue: '「抽到這張不能反悔！倒數 3 秒全部人照著卡片動作定格！」',
     tip: '最容易拍到全場笑到東倒西歪的真實花絮神照。',
     tags: ['盲盒挑戰', '闖關', '全員崩壞']
   },
   {
-    id: 141, category: 'fun', title: '漫天撒花瓣／拉彩帶狂歡', img: null,
+    id: 141, category: 'fun', title: '漫天撒花瓣／拉彩帶狂歡', img: 'images/poses/pose_141.jpg',
     howTo: '伴郎伴娘從四面八方拉彩帶砲或狂撒鮮花花瓣，新人在漫天紙花中激動擁抱大笑！',
     cue: '「彩帶往斜上方拉！新人在中間大笑或親吻，氣氛炸起來！」',
     tip: '提醒大家拉砲朝天空 45 度角，別對著新人臉射擊。',
     tags: ['彩帶砲', '花瓣雨', '壓軸狂歡']
   },
   {
-    id: 142, category: 'fun', title: 'KUSO 漫畫對話框／拿大蔥', img: null,
+    id: 142, category: 'fun', title: 'KUSO 漫畫對話框／拿大蔥', img: 'images/poses/pose_142.jpg',
     howTo: '拿手作漫畫對話框牌子（如「救命」「我願意才怪」）或拿一把大蔥代替捧花拍反差大片！',
     cue: '「手舉大蔥像拿高級捧花一樣，表情要超認真超唯美！」',
     tip: '道具越接地氣、表情越正經，出來的畫面就越爆笑。',
     tags: ['KUSO道具', '對話框', '創意']
   },
   {
-    id: 143, category: 'fun', title: '「打電動被老婆抓包」情境劇', img: null,
+    id: 143, category: 'fun', title: '「打電動被老婆抓包」情境劇', img: 'images/poses/pose_143.jpg',
     howTo: '新郎蹲在角落偷滑手機或拿手把打電動，新娘在身後默默微笑盯著他看，滿滿既視感！',
     cue: '「新郎專心偷滑手機！新娘在後面雙手抱胸死亡微笑盯著他！」',
     tip: '也可以套用到其他兩人的日常興趣（如搶零食、買球鞋）。',
     tags: ['情境劇', '日常搞笑', '反差']
   },
   {
-    id: 144, category: 'fun', title: '白紗配球鞋／皮衣酷甜風', img: null,
+    id: 144, category: 'fun', title: '白紗配球鞋／皮衣酷甜風', img: 'images/poses/pose_144.jpg',
     howTo: '新娘穿上個性皮衣、高舉裙擺露出情侶球鞋，和戴墨鏡的新郎一起比 Rock 手勢！',
     cue: '「裙子拉起來秀出情侶球鞋！比出最帥的街頭手勢！」',
     tip: '外拍走到腳酸換球鞋時順手就能拍，個性十足。',
     tags: ['球鞋', '皮衣', '酷甜']
   },
   {
-    id: 145, category: 'fun', title: '頭紗當披風「超人夫妻」', img: null,
+    id: 145, category: 'fun', title: '頭紗當披風「超人夫妻」', img: 'images/poses/pose_145.jpg',
     howTo: '兩人把長頭紗一起披在肩上當超人披風，一手插腰、一手指向天空擺出英雄姿勢！',
     cue: '「頭紗披起來！兩個人演超人出動，單手指天擺出英雄臉！」',
     tip: '搭配微風或助理在旁輕甩頭紗，氣勢搞笑兼具。',
     tags: ['頭紗', '超人', '搞怪']
   },
   {
-    id: 146, category: 'fun', title: '香檳噴射派對狂歡', img: null,
+    id: 146, category: 'fun', title: '香檳噴射派對狂歡', img: 'images/poses/pose_146.jpg',
     howTo: '在戶外草地用力搖晃香檳並開啟噴射泡沫，新人與親友們在香檳雨中尖叫大笑！',
     cue: '「用力搖！瓶口朝斜前方安全處打開，大家張嘴尖叫大笑！」',
     tip: '限戶外且拍完所有正式照後的壓軸環節，避免弄濕禮服。',
     tags: ['香檳噴射', '派對', '壓軸']
   },
   {
-    id: 147, category: 'fun', title: '泡泡槍狂噴童趣大亂鬥', img: null,
+    id: 147, category: 'fun', title: '泡泡槍狂噴童趣大亂鬥', img: 'images/poses/pose_147.jpg',
     howTo: '請伴郎伴娘或小朋友拿電動泡泡槍瘋狂掃射，新人在夢幻泡泡海裡玩鬧大笑！',
     cue: '「泡泡槍全開掃射！新人別管鏡頭，開心戳泡泡大笑！」',
     tip: '逆光時每一顆泡泡都會閃閃發亮，夢幻又超歡樂。',
     tags: ['泡泡槍', '童趣', '夢幻']
   },
   {
-    id: 148, category: 'fun', title: '毛小孩搶鏡當 C 位主角', img: null,
+    id: 148, category: 'fun', title: '毛小孩搶鏡當 C 位主角', img: 'images/poses/pose_148.jpg',
     howTo: '把毛小孩抱到前景最靠近鏡頭的位置當主角，新人在後方當模糊背景板甜蜜親吻！',
     cue: '「毛孩看這裡（晃零食）！新人在後面當背景板放閃親一下！」',
     tip: '超有創意的寵物婚紗視角，毛孩一臉呆萌反差超可愛。',
     tags: ['毛小孩', '創意視角', '超萌']
   },
   {
-    id: 149, category: 'fun', title: '人生四格鬼臉連拍', img: null,
+    id: 149, category: 'fun', title: '人生四格鬼臉連拍', img: 'images/poses/pose_149.jpg',
     howTo: '新人或拉上伴郎伴娘緊貼鏡頭，連續拍出「甜笑 → 眨眼 → 嘟嘴 → 崩壞鬼臉」四連拍！',
     cue: '「連拍四張！1 甜笑、2 眨眼、3 嘟嘴、4 全員最醜鬼臉！」',
     tip: '最後拼成四宮格就是最棒的婚禮拍貼紀念照。',
     tags: ['人生四格', '鬼臉', '可愛']
   },
   {
-    id: 150, category: 'fun', title: '親友「借位踩新郎／吃掉新郎」', img: null,
+    id: 150, category: 'fun', title: '親友「借位踩新郎／吃掉新郎」', img: 'images/poses/pose_150.jpg',
     howTo: '利用廣角遠近借位，伴郎或新娘在前景抬起鞋底，遠方的新郎演被踩扁求饒的搞笑戲碼！',
     cue: '「前景把腳抬起來對準位置！遠方新郎快演被踩扁掙扎的表情！」',
     tip: '戶外大空地超好玩，攝影師看螢幕微調站位一次就成功！',

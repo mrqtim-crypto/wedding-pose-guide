@@ -22,7 +22,6 @@
   let pinBuffer = '';
   let currentCat = 'all';
   let currentSearch = '';
-  let onlyIllustrated = false;
   let currentFilteredList = [...POSES_DATA];
   let currentModalIndex = 0;
   let favorites = loadFavorites();
@@ -41,7 +40,6 @@
   const emptySearchState = document.getElementById('emptySearchState');
   const resultCountText = document.getElementById('resultCountText');
   const resetFilterBtn = document.getElementById('resetFilterBtn');
-  const onlyIllustratedBtn = document.getElementById('onlyIllustratedBtn');
   const quickRandomBtn = document.getElementById('quickRandomBtn');
 
   const cueList = document.getElementById('cueList');
@@ -220,7 +218,6 @@
     const q = currentSearch.trim().toLowerCase();
     return POSES_DATA.filter(p => {
       if (currentCat !== 'all' && p.category !== currentCat) return false;
-      if (onlyIllustrated && !p.img) return false;
       if (!q) return true;
       const hay = `${p.id} ${p.title} ${p.howTo} ${p.cue} ${p.tip} ${p.tags.join(' ')} ${CAT_LABELS[p.category]}`.toLowerCase();
       return hay.includes(q);
@@ -307,17 +304,9 @@
   resetFilterBtn.addEventListener('click', () => {
     currentCat = 'all';
     currentSearch = '';
-    onlyIllustrated = false;
-    onlyIllustratedBtn.classList.remove('active');
     searchInput.value = '';
     clearSearchBtn.classList.add('hidden');
     document.querySelectorAll('.cat-chip').forEach(c => c.classList.toggle('active', c.dataset.cat === 'all'));
-    renderGallery();
-  });
-
-  onlyIllustratedBtn.addEventListener('click', () => {
-    onlyIllustrated = !onlyIllustrated;
-    onlyIllustratedBtn.classList.toggle('active', onlyIllustrated);
     renderGallery();
   });
 
