@@ -8,7 +8,8 @@
     groom: '🤵 新郎',
     couple: '💑 雙人',
     group: '👨‍👩‍👧‍👦 親友合照',
-    fun: '🎉 趣味搞怪'
+    fun: '🎉 趣味搞怪',
+    selfie: '🤳 情侶自拍'
   };
 
   const CAT_ICONS = {
@@ -16,7 +17,8 @@
     groom: '🤵',
     couple: '💑',
     group: '👨‍👩‍👧‍👦',
-    fun: '🎉'
+    fun: '🎉',
+    selfie: '🤳'
   };
 
   let pinBuffer = '';
@@ -231,7 +233,7 @@
     const numStr = `#${String(pose.id).padStart(2, '0')}`;
 
     const visualHtml = pose.img
-      ? `<img src="${pose.img}?v=30" alt="${pose.title}" loading="lazy" />`
+      ? `<img src="${pose.img}?v=31" alt="${pose.title}" loading="lazy" />`
       : `<div class="pose-placeholder">
            <div class="pose-placeholder-icon">${CAT_ICONS[pose.category]}</div>
            <p class="pose-placeholder-desc">${pose.howTo}</p>
@@ -414,7 +416,7 @@
     modalMeta.textContent = `#${String(pose.id).padStart(2, '0')} · ${CAT_LABELS[pose.category]}`;
     if (pose.img) {
       modalImgWrap.classList.remove('hidden');
-      modalImg.src = `${pose.img}?v=30`;
+      modalImg.src = `${pose.img}?v=31`;
       modalImg.alt = pose.title;
     } else {
       modalImgWrap.classList.add('hidden');

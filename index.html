@@ -6,15 +6,15 @@
   <meta name="theme-color" content="#FAF7F2" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <title>婚紗＆類婚紗 150 招姿勢圖鑑</title>
-  <link rel="stylesheet" href="styles.css?v=20261221-30" />
+  <title>婚紗＆情侶自拍 180 招姿勢圖鑑</title>
+  <link rel="stylesheet" href="styles.css?v=20261221-31" />
 </head>
 <body>
   <!-- ==================== 密碼鎖畫面 (PIN: 0310) ==================== -->
   <div id="lockScreen" class="lock-screen" aria-label="密碼驗證畫面">
     <div class="lock-card">
       <div class="lock-badge">💍 WEDDING POSE GUIDE</div>
-      <h1 class="lock-title">婚紗＆類婚紗 150 招圖鑑</h1>
+      <h1 class="lock-title">婚紗＆情侶自拍 180 招圖鑑</h1>
       <p class="lock-subtitle">請輸入 4 位數專屬密碼解鎖</p>
 
       <div id="pinDots" class="pin-dots" aria-live="polite">
@@ -48,8 +48,8 @@
     <header class="app-header">
       <div class="header-inner">
         <div>
-          <div class="header-eyebrow">WEDDING POSE GUIDE · v3.0</div>
-          <h1 class="header-title">婚紗＆類婚紗 150 招</h1>
+          <div class="header-eyebrow">WEDDING POSE GUIDE · v3.1</div>
+          <h1 class="header-title">婚紗＆情侶自拍 180 招</h1>
         </div>
         <div class="header-actions">
           <button id="refreshAppBtn" class="icon-pill-btn refresh-btn" type="button" title="強制檢查並更新至最新版本">🔄 更新</button>
@@ -64,23 +64,24 @@
         <!-- 搜尋列 -->
         <div class="search-wrap">
           <span class="search-icon">🔍</span>
-          <input id="searchInput" type="search" placeholder="搜尋姿勢、道具、場景（如：捧花、階梯、伴郎）" autocomplete="off" />
+          <input id="searchInput" type="search" placeholder="搜尋姿勢、道具（如：三腳架、對鏡、0.5x、捧花、抬新郎）" autocomplete="off" />
           <button id="clearSearchBtn" class="clear-search hidden" type="button" aria-label="清除搜尋">✕</button>
         </div>
 
-        <!-- 五大分類切換列（3×2 固定兩排，不需滑動） -->
+        <!-- 六大分類切換列（全寬全部 + 3×2 固定兩排，完全免滑動） -->
         <div class="category-bar" role="tablist" aria-label="姿勢分類">
-          <button class="cat-chip active" data-cat="all" role="tab"><span>✨ 全部</span><span class="cat-count">150</span></button>
+          <button class="cat-chip cat-chip-all active" data-cat="all" role="tab"><span>✨ 全部姿勢</span><span class="cat-count">180</span></button>
           <button class="cat-chip" data-cat="bride" role="tab"><span>👰 新娘</span><span class="cat-count">30</span></button>
           <button class="cat-chip" data-cat="groom" role="tab"><span>🤵 新郎</span><span class="cat-count">30</span></button>
           <button class="cat-chip" data-cat="couple" role="tab"><span>💑 雙人</span><span class="cat-count">30</span></button>
           <button class="cat-chip" data-cat="group" role="tab"><span>👨‍👩‍👧‍👦 親友</span><span class="cat-count">30</span></button>
           <button class="cat-chip" data-cat="fun" role="tab"><span>🎉 趣味</span><span class="cat-count">30</span></button>
+          <button class="cat-chip" data-cat="selfie" role="tab"><span>🤳 自拍</span><span class="cat-count">30</span></button>
         </div>
       </div>
 
       <div class="result-meta">
-        <span id="resultCountText">顯示 150 組姿勢</span>
+        <span id="resultCountText">顯示 180 組姿勢</span>
         <div class="meta-actions">
           <button id="quickRandomBtn" class="mini-text-btn" type="button">🎲 隨機推薦一招</button>
         </div>
@@ -91,7 +92,7 @@
       <div id="emptySearchState" class="empty-state hidden">
         <div class="empty-icon">📷</div>
         <p>找不到符合條件的姿勢，試試看別的關鍵字吧！</p>
-        <button id="resetFilterBtn" class="primary-btn" type="button">顯示全部 150 組</button>
+        <button id="resetFilterBtn" class="primary-btn" type="button">顯示全部 180 組</button>
       </div>
     </main>
 
@@ -122,7 +123,7 @@
       <div id="emptyFavState" class="empty-state">
         <div class="empty-icon">🤍</div>
         <p>還沒有收藏任何必拍姿勢喔！<br>去「姿勢圖鑑」點一下愛心就能加入清單。</p>
-        <button id="goGalleryBtn" class="primary-btn" type="button">去逛 150 組姿勢圖鑑</button>
+        <button id="goGalleryBtn" class="primary-btn" type="button">去逛 180 組姿勢圖鑑</button>
       </div>
     </main>
 
@@ -188,7 +189,7 @@
   <!-- Toast 提示 -->
   <div id="toast" class="toast hidden" role="status"></div>
 
-  <script src="data.js?v=20261221-30"></script>
-  <script src="app.js?v=20261221-30"></script>
+  <script src="data.js?v=20261221-31"></script>
+  <script src="app.js?v=20261221-31"></script>
 </body>
 </html>
