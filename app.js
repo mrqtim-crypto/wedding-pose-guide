@@ -233,7 +233,7 @@
     const numStr = `#${String(pose.id).padStart(2, '0')}`;
 
     const visualHtml = pose.img
-      ? `<img src="${pose.img}?v=32" alt="${pose.title}" loading="lazy" />`
+      ? `<img src="${pose.img}?v=33" alt="${pose.title}" loading="lazy" />`
       : `<div class="pose-placeholder">
            <div class="pose-placeholder-icon">${CAT_ICONS[pose.category]}</div>
            <p class="pose-placeholder-desc">${pose.howTo}</p>
@@ -416,7 +416,7 @@
     modalMeta.textContent = `#${String(pose.id).padStart(2, '0')} · ${CAT_LABELS[pose.category]}`;
     if (pose.img) {
       modalImgWrap.classList.remove('hidden');
-      modalImg.src = `${pose.img}?v=32`;
+      modalImg.src = `${pose.img}?v=33`;
       modalImg.alt = pose.title;
     } else {
       modalImgWrap.classList.add('hidden');
